@@ -1,7 +1,7 @@
 Neem eens een kijkje door onze wiki:
 
 * 📄 [Methodisch handelen](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/wiki/%F0%9F%93%84-Methodisch-Handelen)
-* 🤲🏼 [Samenwerken]()
+* 🤲🏼 [Samenwerken](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/wiki/%F0%9F%A4%B2%F0%9F%8F%BC-Samenwerken)
 * 💬 [Communiceren]()
 * 💡 [Probleemoplossend vermogen]()
 * 📚 [Lerend vermogen]()
