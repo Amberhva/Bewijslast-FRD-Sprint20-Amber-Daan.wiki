@@ -22,4 +22,15 @@ Dit is een overzicht van al mijn voltooide tickets. Hoewel mijn taken mogelijk n
 
 ## 4.1.3.Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ### Amber
+Zoals eerder vermeld is toegankelijkheid binnen FRD een prioriteit. Alles wat er word gebouwd moet toegankelijk zijn voor iedereen. Ik kreeg recent de taak om een carousel te gaan maken voor de homepagina van de nieuwe FRD website. Het carousel laat de blogs zien die door FRD zijn geschreven. Ik heb dus gevraagd aan mijn teamlead of ik hier een library voor mocht gaan gebruiken. Hier had ik goedkeuring voor gekregen. Maar ondanks dat carousels erg handig zijn om de inhoud van een website in beperkte ruimte weer te laten geven, zijn er vaak ernstige toegankelijkheidsproblemen.
+
+Toen kwam ik uit op een library genaamd Splide. Splide is een library wat ernaar streeft om de toegankelijkheid te verbeteren, zodat iedereen gebruik kan maken van een carousel. Hoe perfect is dat nou voor FRD. Na wat onderzoek te hebben gedaan, kwam ik uit op een aantal dingen wat Splide zo toegankelijk maakt:
+* Splide v4 voldoet aan het W3C Carousel Design Pattern en bevat een Live Region die screenreaders de inhoud laat lezen wanneer dia's veranderen
+* Je hebt de keus om een basis of tab-carousel te implementeren
+* De container om de carousel heen informeert hulpmiddelen (bijv. screenreader) dat het carousel deel uitmaakt van de hoofdinhoud
+* Er is een toetsenbord interactie
+* Splide bevat focusstijlen voor de pijlen, paginering en thumbnails om de focus-indicator zichtbaar te maken voor toetsenbordgebruikers.
+* Dia's die niet volledig zichtbaar zijn worden verborgen door het aria hidden attribuut te gebruiken
+* Splide wijst de juiste attributen toe aan carrousel-elementen. Voeg toegankelijke namen en vertaalde teksten toe voor gebruikers.
+
 ### Daan
