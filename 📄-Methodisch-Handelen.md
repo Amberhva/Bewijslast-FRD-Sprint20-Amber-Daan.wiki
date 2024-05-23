@@ -1,6 +1,6 @@
 # 4.1.1 Je richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
-## Amber
-### Asana
+### Amber
+## Asana
 Binnen FRD maken we gebruik van het programma Asana voor het beheren van projecttickets. Het takenbord is verdeeld in drie teams: Custom Team, Accessibility Team en Support Team. Ik maak deel uit van het Custom Team. Momenteel werk ik aan drie verschillende componenten van de nieuwe FRD-website en een ontwerp bouwen voor de Crelo website, dus de meeste van mijn tickets zijn hierop gericht.
 
 Als er een ticket wordt aangemaakt, houden we eigenlijk rekening met een aantal dingen; de prioriteit van de ticket, moeilijkheidsgraad, hoever we zijn met de ticket (to be started, on-track, at risk, off track) en de hoeveelheid tijd dat je denk dat het gaat kosten. Dit zijn de labels wat verplicht ingevuld moet worden wanneer er een nieuwe ticket wordt aangemaakt. Zo weet het hele team wat de voortgang is.
@@ -14,14 +14,14 @@ Dit is een overzicht van al mijn voltooide tickets. Hoewel mijn taken mogelijk n
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/bed78f56-e88f-4fbd-8539-4ab0e51ad0e2)
 
-## Daan
+### Daan 4.1.1
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
-## Amber
-## Daan
+### Amber
+### Daan
 
 # 4.1.3.Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
-## Amber
+### Amber
 Zoals eerder vermeld is toegankelijkheid binnen FRD een prioriteit. Alles wat er word gebouwd moet toegankelijk zijn voor iedereen. Ik kreeg recent de taak om een carousel te gaan maken voor de homepagina van de nieuwe FRD website. Het carousel laat de blogs zien die door FRD zijn geschreven. Ik heb dus gevraagd aan mijn teamlead of ik hier een library voor mocht gaan gebruiken. Hier had ik goedkeuring voor gekregen. Maar ondanks dat carousels erg handig zijn om de inhoud van een website in beperkte ruimte weer te laten geven, zijn er vaak ernstige toegankelijkheidsproblemen.
 
 Toen kwam ik uit op een library genaamd Splide. Splide is een library wat ernaar streeft om de toegankelijkheid te verbeteren, zodat iedereen gebruik kan maken van een carousel. Hoe perfect is dat nou voor FRD. Na wat onderzoek te hebben gedaan, kwam ik uit op een aantal dingen wat Splide zo toegankelijk maakt:
@@ -33,4 +33,4 @@ Toen kwam ik uit op een library genaamd Splide. Splide is een library wat ernaar
 * Dia's die niet volledig zichtbaar zijn worden verborgen door het aria hidden attribuut te gebruiken
 * Splide wijst de juiste attributen toe aan carrousel-elementen. Voeg toegankelijke namen en vertaalde teksten toe voor gebruikers.
 
-## Daan
+### Daan
