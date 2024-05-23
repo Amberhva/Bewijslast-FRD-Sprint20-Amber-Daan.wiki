@@ -12,8 +12,30 @@ Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te bl
 
 # 4.5.2 Je maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
-### Team cursors component 
+### Dynamisch maken van team cursors
+Ook moesten de team cursors dynamisch gemaakt worden. Dus binnen Storyblok moest je een nieuwe cursor aan kunnen maken en die zou dan automatisch te zien zijn op de website, waar de persoon ook een eigen kleur kan kiezen. Ik had geen idee hoe ik dit zou moeten doen, dus ben ik begonnen met research doen hoe ik dit kon bereiken binnen Storyblok. Ik ben erachter gekomen dat je met Storyblok apps kan downloaden. Ik had vervolgens de app Color Picker gedownload, want dat was precies wat ik nodig had. Vervolgens heb ik een blok moeten maken waar je een plug-in kan kiezen en dit heb ik color genoemd. Ik had totaal drie kleuren nodig, dus de andere twee heb ik gradient_color en box_shadow genoemd.
 
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/b2b44918-7d94-41f5-a6e0-ef7c26caf337)
+
+Ik heb vervolgens alle divs in mijn code kunnen verwijderen op eentje na (ik had dit component eerst statisch gemaakt) aangezien ik alle svg items dynamisch ga inladen. Ik heb een stukje code geschreven dat een lijst van cursors met een specifieke SVG-afbeelding en naam weergeeft, waarbij de stijl van elk cursor-item dynamisch wordt aangepast op basis van de eigenschappen van het betreffende item in blok.cursors.
+
+```svelte
+{#if blok.cursors[0]}
+    {#each blok.cursors as svgItems}
+        <div class="svg-item">
+            <svg width="25" height="32" viewBox="0 0 25 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4.90529 31.2229L0 3.52652L23.651 20.0799L11.5249 22.2079L11.2091 22.4418L4.90529 31.2229Z" fill="white"/>
+                <path d="M2.46484 7.37704L5.89854 26.7645L10.2064 20.8325L10.3489 20.629L19.1837 19.0785L2.46484 7.37704Z" fill="{svgItems.color.color}"/>
+            </svg>
+            <span style="
+                background-image: linear-gradient(to right, {svgItems.color.color}, {svgItems.color.color}, {svgItems.gradient_color.color});
+                box-shadow: 0 0 40px 30px {svgItems.box_shadow.color};">
+                {svgItems.name}
+            </span>
+        </div>
+    {/each} 
+    {/if} 
+```
 
 ## Daan
 
@@ -25,5 +47,5 @@ Ik werk momenteel nog steeds aan de nieuwe website, maar dit keer mocht ik werke
 Ik had echt geen idee hoe ik dit zou moeten doen, en mijn collega Rowin is erg goed in Javascript. Dus ik ben naar hem toe gegaan om te vragen hoe ik dit het beste kan aanpakken. Hij gaf me uiteindelijk de tip om een functie te maken waar er word gecheckt of de muis in de sectie is, als dit zo is laat dan de class zien. Wanneer de muis de sectie verlaat, maak de class weer hidden. Hij had me ook een project als voorbeeld laten zien wat hij had gemaakt voor school. Dit heeft me ook geholpen om een beter inzicht te krijgen. Uiteindelijk heb ik de functie kunnen toepassen. Zie hieronder: 
 
 https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/7dd0d9a8-4476-4e67-a32d-4a6fade52be7
-
+ 
 ## Daan
