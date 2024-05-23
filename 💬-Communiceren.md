@@ -30,4 +30,18 @@ Uiteindelijk vertelde Rowin me ook dat de scroll animatie ook heel vet zou zijn 
 
 # 4.3.3 Je documenteert op professionele wijze en bespreekt voortgang met belanghebbenden. 
 ## Amber
+
+### Commit naar de branch
+Omdat we bezig zijn met het bouwen van de nieuwe FRD website, werken we allemaal binnen 1 project, maar wel ieder op zijn/haar eigen branch. Dit is om merge conflicten te voorkomen. Wanneer ik veranderingen heb gemaakt aan de componenten waar ik aan gewerkt heb, push ik dit naar mijn eigen branch met een nuttige titel en een omschrijving van wat ik heb gedaan. Dit is niet alleen duidelijk voor mij wanneer ik een commit terug wil gaan als een foutje is, maar zo weten mijn collega's ook waar ik mee bezig ben geweest wanneer we onze branches mergen naar de dev branch. 
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/833734a0-e71b-4cf4-9d1b-739ae0b62511)
+
+### Clockify
+Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier selecteer je dan aan welk project je hebt gewerkt en zet je in de omschrijving wat je hebt gedaan. Ik probeer altijd zo uitgebreid mogelijk te omschrijven wat ik heb gedaan die dag en hoeveel uur ik daaraan bezig ben geweest.
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/03a6be58-139f-42a1-b82a-42895a286952)
+
+### Weekly stand-up
+Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze tickets met elkaar bespreken. Zijn er problemen waar we tegenaan lopen? Kan iedereen verder? 
+
 ## Daan
