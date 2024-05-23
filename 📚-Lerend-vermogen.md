@@ -19,4 +19,7 @@ Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te bl
 
 # 4.5.3 Je kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
 ## Amber
+### Team cursors component
+Ik werk momenteel nog steeds aan de nieuwe website, maar dit keer mocht ik werken aan drie verschillende componenten. Eentje daarvan was een component waar je 
+
 ## Daan
