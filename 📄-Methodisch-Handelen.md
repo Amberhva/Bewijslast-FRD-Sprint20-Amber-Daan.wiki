@@ -14,7 +14,7 @@ Dit is een overzicht van al mijn voltooide tickets. Hoewel mijn taken mogelijk n
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/bed78f56-e88f-4fbd-8539-4ab0e51ad0e2)
 
-### Daan
+## Daan
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
 ## Amber
