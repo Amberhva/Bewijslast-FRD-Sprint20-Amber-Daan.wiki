@@ -17,7 +17,7 @@ Ook moesten de team cursors dynamisch gemaakt worden. Dus binnen Storyblok moest
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/b2b44918-7d94-41f5-a6e0-ef7c26caf337)
 
-Ik heb vervolgens alle divs in mijn code kunnen verwijderen op eentje na (ik had dit component eerst statisch gemaakt) aangezien ik alle svg items dynamisch ga inladen. Ik heb een stukje code geschreven dat een lijst van cursors met een specifieke SVG-afbeelding en naam weergeeft, waarbij de stijl van elk cursor-item dynamisch wordt aangepast op basis van de eigenschappen van het betreffende item in blok.cursors.
+Ik heb vervolgens alle divs in mijn code kunnen verwijderen op eentje na (ik had dit component eerst statisch gemaakt) aangezien ik alle svg items dynamisch ga inladen. Met de hulp ChatGPT heb ik een stukje code geschreven dat een lijst van cursors met een specifieke SVG-afbeelding en naam weergeeft, waarbij de stijl van elk cursor-item dynamisch wordt aangepast op basis van de eigenschappen van het betreffende item in blok.cursors. Rowin, mijn teamlead, moest ook een component op dezelfde manier in Storyblok zetten, dus heb ik hem later uit kunnen leggen hoe ik dit in Storyblok heb gedaan en hoe wat ik heb gedaan qua code.
 
 ```svelte
 {#if blok.cursors[0]}
