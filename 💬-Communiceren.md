@@ -10,6 +10,7 @@ Ik heb bijvoorbeeld de taak gekregen om drie ontworpen componenten te bouwen voo
 Wanneer ik een nieuwe taak krijg toegewezen, vraag ik altijd door om nog meer duidelijkheid te krijgen over wat de designer precies in gedachte had tijdens het ontwerpen van de nieuwe website. Voor de cursors was het me niet duidelijk of ze geanimeerd moesten worden, of op een plek moesten blijven staan. Voor het component met de titel 'for any device' was het me niet duidelijk of de balk met desktop, phone, vr/ar etc. ook geanimeerd moest worden en daarnaast was het me ook niet duidelijk of het component met de blogs, of ik daar een library mocht voor gebruiken of niet. Dit heb ik allemaal nagevraagd uiteraard. Zie hieronder een voorbeeld:
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/9a3a3b1b-55f2-456c-8c0a-4605bde08eb0)
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/57423fba-a5d2-4e39-b169-21a29bff88c8)
 
 ## Daan
 
