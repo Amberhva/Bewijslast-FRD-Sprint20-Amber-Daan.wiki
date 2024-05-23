@@ -1,6 +1,6 @@
 # 4.1.1 Je richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
-### Amber
-## Asana
+## Amber
+### Asana
 Binnen FRD maken we gebruik van het programma Asana voor het beheren van projecttickets. Het takenbord is verdeeld in drie teams: Custom Team, Accessibility Team en Support Team. Ik maak deel uit van het Custom Team. Momenteel werk ik aan drie verschillende componenten van de nieuwe FRD-website en een ontwerp bouwen voor de Crelo website, dus de meeste van mijn tickets zijn hierop gericht.
 
 Als er een ticket wordt aangemaakt, houden we eigenlijk rekening met een aantal dingen; de prioriteit van de ticket, moeilijkheidsgraad, hoever we zijn met de ticket (to be started, on-track, at risk, off track) en de hoeveelheid tijd dat je denk dat het gaat kosten. Dit zijn de labels wat verplicht ingevuld moet worden wanneer er een nieuwe ticket wordt aangemaakt. Zo weet het hele team wat de voortgang is.
@@ -14,7 +14,11 @@ Dit is een overzicht van al mijn voltooide tickets. Hoewel mijn taken mogelijk n
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/bed78f56-e88f-4fbd-8539-4ab0e51ad0e2)
 
-### Daan 4.1.1
+## Daan 4.1.1
+### Asana
+
+Bij FRD maken wij gebruik van Asana. Asana kan je gebruiken om taken uit te delen naar mensen binnen je team, Asana lijkt ook heel erg op github projects dat wij voor school gebruiken. Met asana kan je dan dus makkelijk een bord aan maken en bekijken. Wij houden hier bijvoorbeeld ook gemakkelijk mee bij hoelang wij denken bezig te zijn met een opdracht, wanneer het af zou moeten zijn en hoe hoog de prioriteit. Bij FRD hebben wij nu 3 borden staan voor alle teams, namelijk accessibility, customs en support. Ik ben voornamelijk bezig geweest in het accessibility team, maar ik heb ook meerdere tickets gehad in het customs team. Hieronder heb ik een foto geplaatst van hoe het team bord eruit ziet van het accessibility team. Dit bord gaat niet via de DLC, dus moet ik zelf bij houden in welke fase het zit. In de foto zit dan bijvoorbeeld de ticket dat ik een website moet testen op toegankelijkheid, dit behoort dan natuurlijk in de test fase van dit project. Ook staat hier een ticket over het bespreken van verdere mogelijkheden wat betreft een dashboard, dit hoort dan weer in de analyse fase.
+<img width="1280" alt="Schermafbeelding 2024-03-15 203904" src="https://cdn.discordapp.com/attachments/793090681010257933/1219654019824226395/image.png?ex=660c1652&is=65f9a152&hm=032d021da3e677501c8a94da57ee652c8aad0a92d36c6bdc4d818f1871a22568&">
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
 ### Amber
@@ -33,4 +37,4 @@ Toen kwam ik uit op een library genaamd Splide. Splide is een library wat ernaar
 * Dia's die niet volledig zichtbaar zijn worden verborgen door het aria hidden attribuut te gebruiken
 * Splide wijst de juiste attributen toe aan carrousel-elementen. Voeg toegankelijke namen en vertaalde teksten toe voor gebruikers.
 
-### Daan
+## Daan
