@@ -20,6 +20,10 @@ Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te bl
 # 4.5.3 Je kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
 ## Amber
 ### Team cursors component
-Ik werk momenteel nog steeds aan de nieuwe website, maar dit keer mocht ik werken aan drie verschillende componenten. Eentje daarvan was een component waar je 
+Ik werk momenteel nog steeds aan de nieuwe website, maar dit keer mocht ik werken aan drie verschillende componenten. Eentje daarvan was een component waar je de cursors ziet van elke werknemer binnen FRD. Deze cursors heb ik uiteindelijk geanimeerd van binnen naar buiten zodat ze om de tekst heen als een cirkel komen te staan wanneer de gebruiker scrolt. Daarnaast had de designer het idee om de cursor van de gebruiker zelf te veranderen in 'You?' wanneer de cursor in de sectie komt. 
+
+Ik had echt geen idee hoe ik dit zou moeten doen, en mijn collega Rowin is erg goed in Javascript. Dus ik ben naar hem toe gegaan om te vragen hoe ik dit het beste kan aanpakken. Hij gaf me uiteindelijk de tip om een functie te maken waar er word gecheckt of de muis in de sectie is, als dit zo is laat dan de class zien. Wanneer de muis de sectie verlaat, maak de class weer hidden. Hij had me ook een project als voorbeeld laten zien wat hij had gemaakt voor school. Dit heeft me ook geholpen om een beter inzicht te krijgen. Uiteindelijk heb ik de functie kunnen toepassen. Zie hieronder: 
+
+https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/7dd0d9a8-4476-4e67-a32d-4a6fade52be7
 
 ## Daan
