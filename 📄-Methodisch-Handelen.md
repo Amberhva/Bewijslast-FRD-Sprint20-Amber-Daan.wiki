@@ -37,4 +37,12 @@ Toen kwam ik uit op een library genaamd Splide. Splide is een library wat ernaar
 * Dia's die niet volledig zichtbaar zijn worden verborgen door het aria hidden attribuut te gebruiken
 * Splide wijst de juiste attributen toe aan carrousel-elementen. Voeg toegankelijke namen en vertaalde teksten toe voor gebruikers.
 
-## Daan
+## Daan 4.1.3
+### Onyx stress test
+Onyx is een app waar wij bij FRD aan werken, in deze app kan je als student zijnde feedback vragen aan je docenten/studenten en contact met hun opnemen. Bij FRD hebben wij hier lang aan gewerkt en zijn wij in een test fase terecht gekomen, hiervoor zijn wij met z'n alle gaan zitten en hebben wij zoveel mogelijk bugs gezocht en deze met elkaar gedeeld zodat deze voor de eerste release gefixed zou kunnen worden.
+
+![image](https://cdn.discordapp.com/attachments/793090681010257933/1243208054204530769/image.png?ex=6650a339&is=664f51b9&hm=794def87dcec6d71d01d8414b56fc9bcd4fad02ccac2fe355d42c8145bce3adb&)
+![image](https://cdn.discordapp.com/attachments/793090681010257933/1243208168826208276/image.png?ex=6650a355&is=664f51d5&hm=648a4f20ab12fc6f701861986e2de0141f4507ba79be4df935cca543b243fde3&)
+
+### Lead accessibility nieuwe website
+Tijdens het maken van de nieuwe website was ik samen met mijn stagebegelijder de lead in accessibility. Dit hield in dat wij samen soms gingen kijken naar de website en hoe deze verbeterd zou kunnen worden op gebied van toegankelijkheid. Dit kwam dan neer op dat ik bijvoorbeeld ging kijken naar hoe de website reageerd op screen readers, of de tekst goed te lezen was en of alle images wel alt teksten hadden. Een probleem die ik hieruit heb gevonden is dat de font kleur van de tekst soms niet goed te lezen was op bepaalde momenten door de achtergrond. Deze dingen hebben wij vervolgens aan kunnen passen zodat wj op niveau AA kunnen blijven.
