@@ -44,4 +44,6 @@ Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier select
 ### Weekly stand-up
 Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze tickets met elkaar bespreken. Zijn er problemen waar we tegenaan lopen? Kan iedereen verder? Ik probeer ook altijd mijn teamlead op de hoogte te stellen van waar ik mee bezig ben. Wanneer ik iets heb gepushed naar GitHub, of iets heb gedaan die dag waar hij om vroeg, dan communiceer ik dit altijd door.
 
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/5faf03a5-8ed3-4707-9035-d4644d8c9ef8)
+
 ## Daan
