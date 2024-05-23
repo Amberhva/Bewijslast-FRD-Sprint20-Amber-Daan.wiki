@@ -42,6 +42,6 @@ Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier select
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/03a6be58-139f-42a1-b82a-42895a286952)
 
 ### Weekly stand-up
-Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze tickets met elkaar bespreken. Zijn er problemen waar we tegenaan lopen? Kan iedereen verder? 
+Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze tickets met elkaar bespreken. Zijn er problemen waar we tegenaan lopen? Kan iedereen verder? Ik probeer ook altijd mijn teamlead op de hoogte te stellen van waar ik mee bezig ben. Wanneer ik iets heb gepushed naar GitHub, of iets heb gedaan die dag waar hij om vroeg, dan communiceer ik dit altijd door.
 
 ## Daan
