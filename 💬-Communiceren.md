@@ -16,6 +16,16 @@ Wanneer ik een nieuwe taak krijg toegewezen, vraag ik altijd door om nog meer du
 
 # 4.3.2 Je presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 ## Amber
+Ik kreeg voor het onderstaande component de taak om dit te bouwen binnen Sveltekit & Storyblok. Ik heb het component eerst statisch gebouwd binnen Sveltekit. Het idee was eerst om voor elke cursor een animatie af te laten spelen, met de bedoeling dat het lijkt alsof het een cursor is wat over het scherm beweegt. Elke cursor had dan zijn eigen beweging. Ik heb dit als eerst gebouwd maar vond het er persoonlijk erg druk uitzien. Ik heb dus gezocht naar een passende animatie voor de cursors. Toen kwam ik de [CSS Tricks | Scroll Animation](https://css-tricks.com/books/greatest-css-tricks/scroll-animation/) tegen, en dacht dat het perfect zou zijn voor de cursors.
+
+Ik heb dit uiteindelijk besproken met Rowin (de teamlead van Team Customs waar ik in zit) om te checken of hij dit idee ook tof vind en bijpassend voor de nieuwe website. Hij was er erg enthousiast over, en vond het een goed idee om dit toe te passen. Het idee wat ik vertelde is dat de cursors beginnen over de tekst heen in een soort cirkel/groep dicht bij elkaar, en wanneer de gebruiker scrollt dat ze uit elkaar gaan en om de tekst heen zijn te zien. 
+
+<img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/c725d1c3-cdc6-44e6-8595-d3ca567fa30d" width="600" height="300">
+
+Uiteindelijk vertelde Rowin me ook dat de scroll animatie ook heel vet zou zijn op de balk waar 'desktop, phone, vr/ar en tamagotchi' in staat. Dit heb ik uiteindelijk ook toegepast.
+
+<img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/a7998b2a-28ff-4011-80c5-ae62a54a3f88" width="600" height="300">
+
 ## Daan
 
 # 4.3.3 Je documenteert op professionele wijze en bespreekt voortgang met belanghebbenden. 
