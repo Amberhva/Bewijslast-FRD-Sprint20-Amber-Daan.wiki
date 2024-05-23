@@ -26,4 +26,7 @@ Vanwege de diversiteit in ons team vind ik het waardevol om te benadrukken dat e
 
 Daarnaast hebben we buiten werk om nog elke maand een borrel om gezamenlijk als team onze prestaties te vieren. Hier gaan we dan samen eten, drinken en spelletjes doen.
 
-## Daan
+## Daan 4.2.3
+Bij mijn stage werken mensen met veel achtergronden zoals mensen die hiervoor een CMD, mediavormgeving, media development, marketing en fotografie opleiding hebben gedaan. Dit kan mij dan helpen om te zien wat hun kijk is op websites. Ook is er iemand bij mij op werk is die blind is, het is vooral erg intresant om te weten hoe hij websites ervaart, met hem heb ik dan ook meerdere user tests gedaan.
+
+Binnen FRD hebben wij ook meerdere keren een borrel gehad, hierin zijn wij dan samen gekomen om terug te kijken naar alle dingen die wij hebben behaald. Tijdens de rest van de borrel zijn we niet druk bezig met werk, maar zijn wij gezzelig games gaan spelen en bijpraten over ons persoonlijk leven.
