@@ -20,6 +20,6 @@ We hebben ook een fotograaf die hoogwaardige foto's en visuele content maakt voo
 
 Vanwege de diversiteit in ons team vind ik het waardevol om te benadrukken dat elke persoon zijn of haar expertise nuttig is als het gaat om kennis van websites. Bij FRD is er een sterke cultuur van samenwerking, waarbij teamleden op elk vlak (design & development) om hulp kunnen vragen en kunnen profiteren van de diverse kennis en ervaring binnen het team.
 
-Daarnaast hebben we buiten werk om nog elke maand een borrel.
+Daarnaast hebben we buiten werk om nog elke maand een borrel om gezamenlijk als team onze prestaties te vieren. Hier gaan we dan samen eten, drinken en spelletjes doen.
 
 ### Daan
