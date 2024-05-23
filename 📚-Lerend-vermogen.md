@@ -12,6 +12,9 @@ Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te bl
 
 # 4.5.2 Je maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
+### Team cursors component 
+
+
 ## Daan
 
 # 4.5.3 Je kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
