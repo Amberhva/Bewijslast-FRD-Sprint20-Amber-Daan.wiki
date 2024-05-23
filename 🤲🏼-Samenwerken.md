@@ -7,6 +7,8 @@ Elke maandag houden we een weekly stand-up. Dit is een meeting waar we elke week
 
 Daarnaast heb ik ook elke week een check-in met Yunus, mijn collega. Hier bespreek ik met hem de voortgang, laat ik zien waar ik mee bezig ben of ben geweest en als er nog onduidelijkheden zijn op het gebied van een ontwerp of code of andere dingen, dan kan ik dat tijdens de check-in ook met hem bespreken.
 
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/e0b28a92-06f3-493f-8f5c-87c9c79c462f)
+
 ## Daan
 
 # 4.2.3 Je houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen. 
