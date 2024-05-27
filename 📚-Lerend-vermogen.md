@@ -6,7 +6,9 @@ Tijdens mijn stage bij FRD heb ik tot nu toe erg veel geleerd. Ik heb vooral erg
 Omdat ik ook werk aan het bouwen van een nieuwe pagina voor de Crelo website, heb ik meer kennis over Wordpress en Elementor. Mijn collega Yunus heeft veel verstand met het bouwen van websites binnen Wordpress en Elementor, dus ik heb dan ook van hem geleerd hoe je een hele nieuwe webpagina opzet en je custom code kan gebruiken om bepaalde elementen te bouwen.
 
 ### Op de hoogte blijven
-Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te blijven van de laatste nieuwtjes binnen Frontend Development & Design. Enkele waar ik op geabonneerd ben zijn: Frontend Focus, CSS Weekly, Friday Front-end, Javascript Weekly, Web design Weekly. Als ik in de trein zit, onderweg of terug van waar ik naartoe ben geweest, dan lees ik deze nieuwbrieven door om up to date te blijven. Hoewel ik deze informatie niet altijd direct toepas, komt er af en toe iets langs waarvan ik denk dat het waardevol is voor FRD.
+Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te blijven van de laatste nieuwtjes binnen Frontend Development & Design. Enkele waar ik op geabonneerd ben zijn: Frontend Focus, CSS Weekly, Friday Front-end, Javascript Weekly, Web design Weekly. Als ik in de trein zit, onderweg of terug van waar ik naartoe ben geweest, dan lees ik deze nieuwbrieven door om up to date te blijven. Als het voor mij nuttig is, dan pas ik de nieuwe technieken toe binnen mijn project. 
+
+Daarnaast heb ik het boek gekocht van You Don't Know JS! omdat ik merk dat mijn Javascript niet geweldig is en daar graag op wil verbeteren.
 
 ## Daan
 
