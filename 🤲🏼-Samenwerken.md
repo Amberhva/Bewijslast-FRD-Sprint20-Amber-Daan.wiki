@@ -15,7 +15,6 @@ Daarnaast heb ik ook elke week een check-in met Yunus, mijn collega. Hier bespre
 ## Daan
 
 # 4.2.3 Je houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen. 
-## Amber
 Ons team bij FRD is divers en bestaat uit collega's met verschillende achtergronden en expertises. Een groot deel van ons team heeft een opleiding gevolgd in Communication and Multimedia Design (CMD) en hebben daardoor een sterke basis in media- en communicatietechnieken. Hierdoor is er binnen het team een diepgaand begrip van UI/UX design ontwikkeld, wat erg goed van pas komt voor het creëren van eenvoudige en aantrekkelijke gebruikerservaringen.
 
 Daarnaast hebben we een software developer in ons team die ideeën omzet in apps. Zijn technische vaardigheden vullen de creatieve input van de UI/UX-designers aan, waardoor er innovatieve en functionele digitale oplossingen kunnen worden ontwikkeld. 
@@ -25,8 +24,3 @@ We hebben ook een fotograaf die hoogwaardige foto's en visuele content maakt voo
 Vanwege de diversiteit in ons team vind ik het waardevol om te benadrukken dat elke persoon zijn of haar expertise nuttig is als het gaat om kennis van websites. Bij FRD is er een sterke cultuur van samenwerking, waarbij teamleden op elk vlak (design & development) om hulp kunnen vragen en kunnen profiteren van de diverse kennis en ervaring binnen het team.
 
 Daarnaast hebben we buiten werk om nog elke maand een borrel om gezamenlijk als team onze prestaties te vieren. Hier gaan we dan samen eten, drinken en spelletjes doen.
-
-## Daan 4.2.3
-Bij mijn stage werken mensen met veel achtergronden zoals mensen die hiervoor een CMD, mediavormgeving, media development, marketing en fotografie opleiding hebben gedaan. Dit kan mij dan helpen om te zien wat hun kijk is op websites. Ook is er iemand bij mij op werk is die blind is, het is vooral erg intresant om te weten hoe hij websites ervaart, met hem heb ik dan ook meerdere user tests gedaan.
-
-Binnen FRD hebben wij ook meerdere keren een borrel gehad, hierin zijn wij dan samen gekomen om terug te kijken naar alle dingen die wij hebben behaald. Tijdens de rest van de borrel zijn we niet druk bezig met werk, maar zijn wij gezzelig games gaan spelen en bijpraten over ons persoonlijk leven.
