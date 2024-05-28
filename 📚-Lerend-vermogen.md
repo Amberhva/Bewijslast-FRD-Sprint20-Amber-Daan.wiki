@@ -11,6 +11,19 @@ Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te bl
 Daarnaast heb ik het boek gekocht van You Don't Know JS! omdat ik merk dat mijn Javascript niet geweldig is en daar graag op wil verbeteren.
 
 ## Daan 4.5.1
+### bevindingen van FRD
+Ik heb tot nu toe erg veel geleerd bij FRD, ik heb ondere andere geleerd hoe je bepaalde dingen zou kunnen coderen in wordpress. Wordpress wordt erg veel gebruikt bij allemaal verschillende bedrijven, met wordpress kan je namelijk zonder al te veel verstand van websites een simpele pagina opzetten. In wordpress kan je dan ook custom code toepassen. Ik heb dan van Yunus van FRD meerdere dingen geleerd van hoe je custom elementen/pagina's kan maken met wordpress tot hoe je specefieke elementen kunt aanpassen met simpele CSS code.
+
+### Zelf gevonden  bevindingen
+Ik heb voor FRD ook veel speciale dingen zelf moeten uitzoeken, ik heb onder andere heel veel onderzoek gedaan naar cookie meldingen. Ik heb dan gekeken hoe andere websites hier aan voldoen, wat de WCAG richtlijnen zijn waar ik op moet letten en hoe ik het daad werkelijk werkend kan maken.
+
+Ook heb ik heel veel andere dingen uitegezocht. Amber heeft bijvoorbeeld veel moeten werken met storyblok, dit moest ik later ook gaan gebruiken. Zij heeft mij uit kunnen leggen hoe alles werkt door wat schetsen te maken. verder heb ik hierna ook nog wat onderzoek naar gedaan om te kunnen beginnen met het gebruiken van storyblok.
+
+### mailings lijsten en artikelen
+Er zijn meerdere mailings lijsten waar ik op geabonneerd ben zoals CSS Weekly, HTML5 weekly, JS weekly, web design weekly, frontend newsletter & web tools weekly. De meeste mails die ik hier dan van krijg met de nieuwe functies of trucjes lees ik dan door. Het komt niet heel vaak voor dat ik hier iets ook echt van gebruik, maar op z'n tijd komt er wel iets voorbij wat ik denk dat nuttig kan zijn voor bijvoorbeeld FRD.
+
+### You Don't know JS
+Ik had het tijdens mijn assessment over dat ik er soms nog wat moeite heb met JS, Joost heeft mij daarom de tip gegeven om het boek You don't know JS te lezen. Dit boek ben ik vervolgens door gaan bladeren en heb ik meerdere dingen gelezen waar ik echt dingen van heb kunnen leren. Dit boek heeft mij vooral geholpen om Javascript meer te kunnen begrijpen. Vroeger had ik dus nog heel veel moeite met het lezen van javascript, maar door dit boek ben ik daar echt een stuk beter in geworden.
 
 # 4.5.2 Je maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
