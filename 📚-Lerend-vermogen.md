@@ -12,7 +12,7 @@ Daarnaast heb ik het boek gekocht van You Don't Know JS! omdat ik merk dat mijn 
 
 ## Daan 4.5.1
 ### bevindingen van FRD
-Ik heb tot nu toe erg veel geleerd bij FRD, ik heb ondere andere geleerd hoe je bepaalde dingen zou kunnen coderen in wordpress. Wordpress wordt erg veel gebruikt bij allemaal verschillende bedrijven, met wordpress kan je namelijk zonder al te veel verstand van websites een simpele pagina opzetten. In wordpress kan je dan ook custom code toepassen. Ik heb dan van Yunus van FRD meerdere dingen geleerd van hoe je custom elementen/pagina's kan maken met wordpress tot hoe je specefieke elementen kunt aanpassen met simpele CSS code.
+Ik heb tot nu toe erg veel geleerd bij FRD, ik heb ondere andere geleerd hoe je bepaalde dingen zou kunnen coderen in webflow. webflow wordt erg veel gebruikt bij allemaal verschillende bedrijven, met webflow kan je namelijk zonder al te veel verstand van websites een simpele pagina opzetten. In webflow kan je dan ook custom code toepassen. Ik heb dan van Yunus van FRD meerdere dingen geleerd van hoe je custom elementen/pagina's kan maken met webflow tot hoe je specefieke elementen kunt aanpassen met simpele CSS code.
 
 ### Zelf gevonden  bevindingen
 Ik heb voor FRD ook veel speciale dingen zelf moeten uitzoeken, ik heb onder andere heel veel onderzoek gedaan naar cookie meldingen. Ik heb dan gekeken hoe andere websites hier aan voldoen, wat de WCAG richtlijnen zijn waar ik op moet letten en hoe ik het daad werkelijk werkend kan maken.
