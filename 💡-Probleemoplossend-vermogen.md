@@ -2,11 +2,7 @@
 ## Amber
 ## Daan
 
-# 4.4.2 Je combineert onderbouwd frontend principes, conventies en best-practices op inventieve wijze om een passende oplossing voor een opdrachtgever te realiseren.
-## Amber
-## Daan
-
-# 4.4.3 Je schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+# 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ## Amber
 Ik heb voor mij en mijn collega's speciaal een schets gemaakt van hoe Storyblok in elkaar zit. Ik wist nog dat toen ik net begon met het werken binnen Storyblok, dat de documentatie niet bepaald duidelijk was voor mij. Dus ik dacht ik maak een schets en hou het simpel zodat mijn collega's en ik hierop terug kunnen vallen indien nodig.
 
@@ -17,5 +13,10 @@ Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok.
 
 ### Stappenplan
 <img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/125d3e32-c6dc-4a68-9039-54ea6b62fcef" width="600" height="500">
+
+## Daan
+
+# 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
+## Amber
 
 ## Daan
