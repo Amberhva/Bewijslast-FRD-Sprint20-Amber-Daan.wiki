@@ -8,4 +8,9 @@
 
 # 4.4.3 Je schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ## Amber
+Ik heb voor mijn collega's speciaal een schets gemaakt van hoe Storyblok in elkaar zit. Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok. Ik leg dus uit wat een Story is, welke verschillende blokken er zijn binnen Storyblok en waar elke voor staat, en wat de field types zijn. De reden waarom ik dit heb gemaakt is zodat het niet alleen voor mezelf duidelijker maakt, maar ook voor mijn collega's. Daan heeft ook mee gewerkt aan de nieuwe FRD website en daar moest hij ook met Storyblok werken. Ik heb hem dus deze schets laten zien en het dankzij deze schets werd het voor hem duidelijk hoe Storyblok in elkaar zit en hoe hij een webpagina opbouwt met blokken. 
+
+<img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/e6fd9ce0-d458-447c-8582-bad5dc9a9f6c" width="600" height="500">
+
+
 ## Daan
