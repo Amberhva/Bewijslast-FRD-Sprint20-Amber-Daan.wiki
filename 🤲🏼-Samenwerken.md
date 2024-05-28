@@ -14,7 +14,12 @@ Daarnaast heb ik ook elke week een check-in met Yunus, mijn collega. Hier bespre
 
 ## Daan 4.2.2
 ### Weekly stand-up
-Elke week beginnen wij met een weekly stand-up, hierin hebben wij het onder andere over wat wij vorige week hebben gedaan en wat wij van plan zijn om deze week allemaalte gaan doen
+Elke week beginnen wij met een weekly stand-up, hierin hebben wij het onder andere over wat wij vorige week hebben gedaan en wat wij van plan zijn om deze week allemaal te gaan doen. Hierin bespreken wij dan ook alle tickets die wij hebben afhankelijk van in welk team je zit. Ik zit dan in het Customs & Accessibility team. Met dit team gaan wij dan alle tickets langs om te vragen hoe het hier mee gaat en of iemand hier nog hulp nodig heeft.
+
+Elke week heb ik ook nog met Rowin of Yunus een check in met hoe het gaat met al mijn opdracht. Hierin gaan wij snel door mijn opdrachten heen en kijken wij of ik ergens problemen mee heb of dat ik denk die te kunnen krijgen.
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/3107bae0-c2d3-4828-bb91-1e28c4aeacec)
+
 
 # 4.2.3 Je houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen. 
 Ons team bij FRD is divers en bestaat uit collega's met verschillende achtergronden en expertises. Een groot deel van ons team heeft een opleiding gevolgd in Communication and Multimedia Design (CMD) en hebben daardoor een sterke basis in media- en communicatietechnieken. Hierdoor is er binnen het team een diepgaand begrip van UI/UX design ontwikkeld, wat erg goed van pas komt voor het creëren van eenvoudige en aantrekkelijke gebruikerservaringen.
