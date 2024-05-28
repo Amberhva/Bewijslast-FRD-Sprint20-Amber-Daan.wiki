@@ -47,3 +47,10 @@ Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze t
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/5faf03a5-8ed3-4707-9035-d4644d8c9ef8)
 
 ## Daan
+### Commit messages
+
+### Clockify
+Hier bij FRD houden wij onze uren bij met clockify, dit is een hele handige tool waarmee wij een timer kunnen zetten van wanneer wij aan het werk zijn en wat wij op dat moment aan het doen zijn. Hiermee kan het dan dus helpen om iedereen te laten zien waarmee wij bezig zijn.
+
+### Weekly stand-up
+Elke maandag hebben wij een weekly stand-up, hierin hebben wij het over wat wij vorige week hebben gedaan en wat wij van plan zijn om deze week te gaan doen. Hierin kijken wij ook altijd naar ons Asana bord waarin onze taken precies staan als tickets. Hier hebben wij het dan over dingen waar wij mogelijk tegen aan zouden kunnen lopen en of iedereen gewoon verder kan met waar hun mee bezig zijn. Ik zelf vertel hier dan dus waar ik mee bezig ben en of ik dingen heb gepushed naar github waar iemand mogelijk naar zou moeten kijken, hierdoor kan iedereen weten waar ik mee bezig ben.
