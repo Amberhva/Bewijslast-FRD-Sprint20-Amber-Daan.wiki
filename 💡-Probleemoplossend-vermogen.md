@@ -157,12 +157,11 @@ Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zi
 	});
 </script>
  
-![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/1ebbd28b-ecb8-49e1-a6e2-247feb30bfd1)
-
 <!-- Laat de content van de story 'Home' -->
 {#if data.story}
 	<StoryblokComponent blok={data.story.content} />
 {/if}
 ``` 
+
 
 ## Daan
