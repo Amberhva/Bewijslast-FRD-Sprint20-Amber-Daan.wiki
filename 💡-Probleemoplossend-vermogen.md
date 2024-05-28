@@ -19,6 +19,7 @@ Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok.
 # 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 ## Amber
 Voor het bouwen aan de nieuwe FRD website heb ik gebruik gemaakt van enkele basis principes van het web. Enkele dingen wat ik heb gedaan zijn:
+### HTML (HyperText Markup Language)
 1. Semantische HTML schrijven - dit is ook een must als het gaat om toegankelijkheid. Dus het was erg belangrijk om me hieraan te houden tijdens het coderen. Zie een voorbeeld hieronder:
 ```svelte
 <section class="for-any-device" use:storyblokEditable={blok}>
@@ -88,7 +89,7 @@ Voor het bouwen aan de nieuwe FRD website heb ik gebruik gemaakt van enkele basi
    </ul>
 </section>
 ```
-
+### CSS (Cascading Style Sheets):
 2. We hebben tijdens het bouwen van de nieuwe FRD website gebruik gemaakt van een global stylesheet waar dus de styling in staat voor elementen die hergebruikt kunnen worden. Denk hierbij aan custom properties voor kleuren en fonts, headings, paragraphs, buttons, margins, responsiveness. Op elk component wat we bouwden importeren we de stylesheet zodat alle styling correct is. Zie voorbeeld hieronder: 
 ```js
 // Importeer het juiste css bestand
@@ -129,5 +130,7 @@ import '/src/styles/global.css';
         }
 <style>
 ```
+
+### JavaScript - Frameworks, API's & Library's
 
 ## Daan
