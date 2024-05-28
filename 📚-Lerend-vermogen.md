@@ -10,7 +10,7 @@ Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te bl
 
 Daarnaast heb ik het boek gekocht van You Don't Know JS! omdat ik merk dat mijn Javascript niet geweldig is en daar graag op wil verbeteren.
 
-## Daan
+## Daan 4.5.1
 
 # 4.5.2 Je maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
