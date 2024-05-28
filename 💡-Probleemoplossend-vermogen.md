@@ -18,5 +18,6 @@ Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok.
 
 # 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 ## Amber
+Ik ben bezig geweest met het bouwen van componenten voor de nieuwe FRD website. Toen ik dit 
 
 ## Daan
