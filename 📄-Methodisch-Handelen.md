@@ -18,7 +18,18 @@ Dit is een overzicht van al mijn voltooide tickets. Hoewel mijn taken mogelijk n
 ### Asana
 
 Bij FRD maken wij gebruik van Asana. Asana kan je gebruiken om taken uit te delen naar mensen binnen je team, Asana lijkt ook heel erg op github projects dat wij voor school gebruiken. Met asana kan je dan dus makkelijk een bord aan maken en bekijken. Wij houden hier bijvoorbeeld ook gemakkelijk mee bij hoelang wij denken bezig te zijn met een opdracht, wanneer het af zou moeten zijn en hoe hoog de prioriteit. Bij FRD hebben wij nu 3 borden staan voor alle teams, namelijk accessibility, customs en support. Ik ben voornamelijk bezig geweest in het accessibility team, maar ik heb ook meerdere tickets gehad in het customs team. Hieronder heb ik een foto geplaatst van hoe het team bord eruit ziet van het accessibility team. Dit bord gaat niet via de DLC, dus moet ik zelf bij houden in welke fase het zit. In de foto zit dan bijvoorbeeld de ticket dat ik een website moet testen op toegankelijkheid, dit behoort dan natuurlijk in de test fase van dit project. Ook staat hier een ticket over het bespreken van verdere mogelijkheden wat betreft een dashboard, dit hoort dan weer in de analyse fase.
-![image](https://cdn.discordapp.com/attachments/793090681010257933/1243197861789958174/image.png?ex=665099bb&is=664f483b&hm=5ab717792c48baca7bfc8255299f7d186c7c06e5913e8b71d40fc3e6bdae5302&)
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/97746d91-c46f-451b-9445-35ac6ba76802)
+
+### Labels
+Hier bij FRD gebruiken wij ook dan labels om het makkelijker te maken om de voortgang van taken te plannen. Hierin staat dan vooral hoelang wij denken hiermee bezig te zijn, hoe belangrijk dit is en of het nog on track is.
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/b718ce56-843a-4208-ba68-208f3f02a88e)
+
+
+### Asana planning accessdash
+Hieronder staat de planning voor de accessdash die ik heb gemaakt. deze planning is alleen de develop fase uit de DLC. Wegens gebrek aan tijd is dit ook een korte versie van de laatste 3 weken
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/7fee25e8-bb1c-4094-b0af-bd5a38023117)
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
 ### Amber
