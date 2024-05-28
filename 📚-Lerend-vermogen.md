@@ -15,7 +15,7 @@ Daarnaast heb ik het boek gekocht van You Don't Know JS! omdat ik merk dat mijn 
 Ik heb tot nu toe erg veel geleerd bij FRD, ik heb ondere andere geleerd hoe je bepaalde dingen zou kunnen coderen in webflow. webflow wordt erg veel gebruikt bij allemaal verschillende bedrijven, met webflow kan je namelijk zonder al te veel verstand van websites een simpele pagina opzetten. In webflow kan je dan ook custom code toepassen. Ik heb dan van Yunus van FRD meerdere dingen geleerd van hoe je custom elementen/pagina's kan maken met webflow tot hoe je specefieke elementen kunt aanpassen met simpele CSS code.
 
 ### Zelf gevonden  bevindingen
-Ik heb voor FRD ook veel speciale dingen zelf moeten uitzoeken, ik heb onder andere heel veel onderzoek gedaan naar cookie meldingen. Ik heb dan gekeken hoe andere websites hier aan voldoen, wat de WCAG richtlijnen zijn waar ik op moet letten en hoe ik het daad werkelijk werkend kan maken.
+Ik heb voor FRD ook veel speciale dingen zelf moeten uitzoeken, ik heb onder andere heel veel onderzoek gedaan naar cookie meldingen. Ik heb dan gekeken hoe andere websites hier aan voldoen, wat de WCAG richtlijnen zijn waar ik op moet letten en hoe ik het daad werkelijk werkend kan maken en hoe het allemaal werkt binnen Webflow en Wordpress.
 
 Ook heb ik heel veel andere dingen uitegezocht. Amber heeft bijvoorbeeld veel moeten werken met storyblok, dit moest ik later ook gaan gebruiken. Zij heeft mij uit kunnen leggen hoe alles werkt door wat schetsen te maken. verder heb ik hierna ook nog wat onderzoek naar gedaan om te kunnen beginnen met het gebruiken van storyblok.
 
