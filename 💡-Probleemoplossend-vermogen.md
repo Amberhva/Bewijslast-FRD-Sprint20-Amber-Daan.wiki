@@ -163,5 +163,7 @@ Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zi
 {/if}
 ``` 
 
+![Schermafbeelding 2024-05-28 150206](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/e086373a-4818-4e59-bb2c-dbdabaaaa6b5)
+
 
 ## Daan
