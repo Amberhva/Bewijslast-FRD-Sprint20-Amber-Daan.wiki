@@ -1,4 +1,4 @@
-# 4.4.1 Je analyseert een vraag, signaleert knelpunten, kiest onderbouwd richting en houdt rekening met directe gevolgen van keuzes.
+# 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
 ## Amber
 ## Daan
 
