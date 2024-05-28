@@ -12,7 +12,9 @@ Daarnaast heb ik ook elke week een check-in met Yunus, mijn collega. Hier bespre
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/e0b28a92-06f3-493f-8f5c-87c9c79c462f)
 
-## Daan
+## Daan 4.2.2
+### Weekly stand-up
+Elke week beginnen wij met een weekly stand-up, hierin hebben wij het onder andere over wat wij vorige week hebben gedaan en wat wij van plan zijn om deze week allemaalte gaan doen
 
 # 4.2.3 Je houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen. 
 Ons team bij FRD is divers en bestaat uit collega's met verschillende achtergronden en expertises. Een groot deel van ons team heeft een opleiding gevolgd in Communication and Multimedia Design (CMD) en hebben daardoor een sterke basis in media- en communicatietechnieken. Hierdoor is er binnen het team een diepgaand begrip van UI/UX design ontwikkeld, wat erg goed van pas komt voor het creëren van eenvoudige en aantrekkelijke gebruikerservaringen.
