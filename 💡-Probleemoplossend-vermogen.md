@@ -132,5 +132,34 @@ import '/src/styles/global.css';
 ```
 
 ### JavaScript - Frameworks, API's & Library's
+4. Zoals ik al eerder heb verteld ben ik bezig met de nieuwe FRD website. Dit wordt gebouwd binnen Sveltekit met Storyblok als Headless CMS. We hebben ervoor gekozen om de website geheel dynamisch te maken en dat is vanwege enkele redenen: betere SEO, snellere laadtijden, schaalbaarheid en efficiëntie. Ik heb zowel meegeholpen aan de componenten voor de home pagina, blog pagina en het dynamisch maken van de about en de contact pagina. Zie hieronder: 
+
+### Home pagina
+Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zien
+```svelte
+<script>
+	// Importeer het juiste css bestand
+	import '/src/styles/main.css';
+
+	// Importeer Storyblok binnen Sveltekit om de functies te kunnen gebruiken
+	// en content te kunnen integreren 
+	import { onMount } from 'svelte';
+	import { useStoryblokBridge, StoryblokComponent } from '@storyblok/svelte';
+ 
+	// Controleer of er data is, zo ja, maak gebruik van de useStoryblokBridge functie
+	// om content vanuit Storyblok in te laden en te updaten wanneer er wijzigingen zijn.
+	export let data;
+	onMount(() => {
+		if (data.story) {
+			useStoryblokBridge(data.story.id, (newStory) => (data.story = newStory));
+		}
+	});
+</script>
+ 
+<!-- Laat de content van de story 'Home' -->
+{#if data.story}
+	<StoryblokComponent blok={data.story.content} />
+{/if}
+``` 
 
 ## Daan
