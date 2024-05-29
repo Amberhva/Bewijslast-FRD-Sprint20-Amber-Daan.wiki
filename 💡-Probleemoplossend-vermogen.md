@@ -347,7 +347,7 @@ Voor dit component heb ik gebruik gemaakt van de SplideJS library. Op de home pa
 ```
 
 ### Toegankelijkheid
-De website is gebouwd met toegankelijkheid als hoge prio. Tijdens het bouwen heb ik rekening gehouden met een aantal dingen, dit zijn:
+5. De website is gebouwd met toegankelijkheid als hoge prio. Tijdens het bouwen heb ik rekening gehouden met een aantal dingen, dit zijn:
 1. Schrijven van semantische HTML code (zie de code bovenaan)
 2. Toegankelijke afbeelding met ALT teksten (deze worden uit Storyblok gehaald):
 ```svelte
