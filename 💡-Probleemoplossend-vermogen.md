@@ -395,5 +395,6 @@ Tijdens mijn stage zijn er een aantal tools die ik heb gebruikt. Dit zijn:
 4. SCSS
 5. Npm
 6. Figma
+7. GitHub
 
 ## Daan
