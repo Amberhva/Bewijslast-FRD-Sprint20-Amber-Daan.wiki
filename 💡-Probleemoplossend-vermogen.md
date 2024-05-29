@@ -134,8 +134,7 @@ import '/src/styles/global.css';
 ### JavaScript - Frameworks, API's & Library's
 4. Zoals ik al eerder heb verteld ben ik bezig met de nieuwe FRD website. Dit wordt gebouwd binnen Sveltekit met Storyblok als Headless CMS. We hebben ervoor gekozen om de website geheel dynamisch te maken en dat is vanwege enkele redenen: betere SEO, snellere laadtijden, schaalbaarheid en efficiëntie. Ik heb zowel meegeholpen aan de componenten voor de home pagina, blog pagina en het dynamisch maken van de about en de contact pagina. Zie hieronder: 
 
-**Home pagina**
-
+**Home pagina**<br>
 Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zien
 ```svelte
 <script>
@@ -162,11 +161,13 @@ Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zi
 	<StoryblokComponent blok={data.story.content} />
 {/if}
 ``` 
-
+**Componenten**<br>
 Hieronder zie je dus de blokken die zijn gemaakt om de Home pagina te bouwen. Deze blokken zijn eigenlijk componenten die je binnen Sveltekit aanmaakt.
 ![Schermafbeelding 2024-05-28 150206](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/e086373a-4818-4e59-bb2c-dbdabaaaa6b5)
 
+**Storyblok API**<br>
 Hieronder zie je de +layout.js om gebruik te kunnen maken van de Storyblok API. Daarnaast importeer ik hier alle componenten die worden gebruikt binnen Storyblok
+
 ```js
 // Importeer de Content types
 import Page from "../components/Storyblok/Page.svelte";
@@ -243,6 +244,106 @@ export async function load() {
     };
 
 }
+```
+
+**Library - SplideJS**<br>
+Voor dit component heb ik gebruik gemaakt van de SplideJS library. Op de home pagina wilden we een carousel hebben van de blog kaartjes. Dit had ik gemaakt met SplideJS. Zie hieronder: 
+```svelte
+<script>
+  // Importeer de storyblokEditable functie vanuit de Storyblok package
+  import { storyblokEditable } from "@storyblok/svelte";
+
+  // Importeer de Splide & SplideSlide om gebruik te maken van de SplideJS
+  import { Splide, SplideSlide } from '@splidejs/svelte-splide';
+  import '@splidejs/svelte-splide/css/core';
+
+  // Definieer de blok
+  export let blok;
+  
+  // Importeer het juiste css bestand
+  import '/src/styles/global.css';
+
+  // Importeer de Card-component
+	import Card from './Storyblok/Card.svelte';
+
+  // Importeer de onMount-functie vanuit Svelte
+  import { onMount } from 'svelte';
+
+  // Importeer de useStoryblokApi-functie vanuit de Storyblok package
+  import { useStoryblokApi } from '@storyblok/svelte';
+
+  // Maak een lege array aan genaamd 'blog' om de blogposts op te slaan
+  let blog = [];
+
+  // Wanneer het component wordt geladen, voer deze functie uit
+  onMount(async () => {
+      // Gebruik de Storyblok API om data op te halen
+      const storyblokApi = useStoryblokApi();
+      // Maak een verzoek naar Storyblok om de Story's op te halen
+      const { data } = await storyblokApi.get('cdn/stories', {
+          version: 'draft', // Gebruik de draft versie van de Story's
+          starts_with: 'blog', // Zoek alleen naar de Story's die met 'blogs' beginnen
+          is_startpage: false // Deze Story's zijn niet de startpagina
+      });
+      // Sla de opgehaalde verhalen op in de 'blog' array
+      blog = data.stories;
+  });
+  
+  let splide;
+  
+  onMount(() => {
+    // Verbind de aangepaste knoppen met de Splide-component
+    document.querySelector('.custom-prev').addEventListener('click', () => {
+      splide.go('<');
+    });
+
+    document.querySelector('.custom-next').addEventListener('click', () => {
+      splide.go('>');
+    });
+  });
+  
+</script>
+
+<section use:storyblokEditable={blok}>
+    <h2>{blok.title}</h2>
+    <p>
+      {blok.subtitle}
+    </p>
+
+    <article class="splide-container">
+      <Splide
+        options={{
+          rewind: true,
+          perPage: 3,
+          perMove: 1,
+          gap: '1em',
+          pagination: false,
+          arrows: false,
+          classes: {
+            arrows: 'splide__arrows', 
+            prev: 'custom-prev', 
+            next: 'custom-next', 
+          },
+          breakpoints: {
+            1000: {
+              gap: '1em',
+              perPage: 2,
+            },
+            650: {
+              perPage: 1,
+            },
+          },
+        }}
+        aria-label="A carousel of the blogs of Future Ready Design"
+        bind:this={splide}
+      >
+
+        {#each blog as blog}
+          <SplideSlide>
+              <Card blog={blog.content} slug={blog.full_slug}/>
+          </SplideSlide>
+        {/each}
+      </Splide>
 ```
 
 ## Daan
