@@ -388,6 +388,12 @@ De website is gebouwd met toegankelijkheid als hoge prio. Tijdens het bouwen heb
 ```
 
 ### Tools
-De tools die ik heb gebruikt tijdens het bouwen van het project is Visual Studio Code.
+Tijdens mijn stage zijn er een aantal tools die ik heb gebruikt. Dit zijn:
+1. Visual Studio Code
+2. Sveltekit
+3. Storyblok
+4. SCSS
+5. Npm
+6. Figma
 
 ## Daan
