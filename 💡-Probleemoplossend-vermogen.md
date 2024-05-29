@@ -346,4 +346,48 @@ Voor dit component heb ik gebruik gemaakt van de SplideJS library. Op de home pa
       </Splide>
 ```
 
+### Toegankelijkheid
+De website is gebouwd met toegankelijkheid als hoge prio. Tijdens het bouwen heb ik rekening gehouden met een aantal dingen, dit zijn:
+1. Schrijven van semantische HTML code (zie de code bovenaan)
+2. Toegankelijke afbeelding met ALT teksten (deze worden uit Storyblok gehaald):
+```svelte
+<img class="card-image" src={blog.image?.filename} alt={blog.image.alt} loading="lazy">
+
+```
+3. Focus-visible pseudo-klasse voor focusindicatoren:
+```css
+&:focus-visible .card .card-link::after {
+  opacity: 1;
+}
+```
+4. Lazy loading van afbeeldingen:
+```svelte
+<img class="card-image" src={blog.image?.filename} alt={blog.image.alt} loading="lazy">
+```
+5. Het gebruik van SVG voor de pijlen:
+```svelte
+<svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4.58203 11H17.4154" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11 4.5835L17.4167 11.0002L11 17.4168" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+```
+6. Responsive design:
+```css
+@media (max-width: 380px) {
+  .card-outer {
+    flex-direction: column; 
+    align-items: center; 
+  }
+  .card {
+    width: 100%; 
+    max-width: none; 
+    height: auto; 
+    margin-bottom: 1.25em; 
+  }
+}
+```
+
+### Tools
+De tools die ik heb gebruikt tijdens het bouwen van het project is Visual Studio Code.
+
 ## Daan
