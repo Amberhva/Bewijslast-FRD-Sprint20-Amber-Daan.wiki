@@ -20,7 +20,7 @@ Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok.
 ## Amber
 Voor het bouwen aan de nieuwe FRD website heb ik gebruik gemaakt van enkele basis principes van het web. Enkele dingen wat ik heb gedaan zijn:
 ### HTML (HyperText Markup Language)
-1. Semantische HTML schrijven - dit is ook een must als het gaat om toegankelijkheid. Dus het was erg belangrijk om me hieraan te houden tijdens het coderen. Zie een voorbeeld hieronder:
+Semantische HTML schrijven - dit is ook een must als het gaat om toegankelijkheid. Dus het was erg belangrijk om me hieraan te houden tijdens het coderen. Zie een voorbeeld hieronder:
 ```svelte
 <section class="for-any-device" use:storyblokEditable={blok}>
     <h2>{blok.title}</h2>
@@ -90,13 +90,13 @@ Voor het bouwen aan de nieuwe FRD website heb ik gebruik gemaakt van enkele basi
 </section>
 ```
 ### CSS (Cascading Style Sheets):
-2. We hebben tijdens het bouwen van de nieuwe FRD website gebruik gemaakt van een global stylesheet waar dus de styling in staat voor elementen die hergebruikt kunnen worden. Denk hierbij aan custom properties voor kleuren en fonts, headings, paragraphs, buttons, margins, responsiveness. Op elk component wat we bouwden importeren we de stylesheet zodat alle styling correct is. Zie voorbeeld hieronder: 
+We hebben tijdens het bouwen van de nieuwe FRD website gebruik gemaakt van een global stylesheet waar dus de styling in staat voor elementen die hergebruikt kunnen worden. Denk hierbij aan custom properties voor kleuren en fonts, headings, paragraphs, buttons, margins, responsiveness. Op elk component wat we bouwden importeren we de stylesheet zodat alle styling correct is. Zie voorbeeld hieronder: 
 ```js
 // Importeer het juiste css bestand
 import '/src/styles/global.css';
 ```
 
-3. Sinds de start van het bouwen van de nieuwe FRD website, hebben we besloten om inline styles te vermijden en gebruik te maken van SCSS. We hebben nog niet gebruik gemaakt van variabelen. Dit willen we laten in de toekomst wel doen. Hieronder een voorbeeld van hoe ik SCSS heb gebruikt voor een component: 
+Sinds de start van het bouwen van de nieuwe FRD website, hebben we besloten om inline styles te vermijden en gebruik te maken van SCSS. We hebben nog niet gebruik gemaakt van variabelen. Dit willen we laten in de toekomst wel doen. Hieronder een voorbeeld van hoe ik SCSS heb gebruikt voor een component: 
 ```svelte
 <style lang="scss">
     section {
@@ -132,7 +132,7 @@ import '/src/styles/global.css';
 ```
 
 ### JavaScript - Frameworks, API's & Library's
-4. Zoals ik al eerder heb verteld ben ik bezig met de nieuwe FRD website. Dit wordt gebouwd binnen Sveltekit met Storyblok als Headless CMS. We hebben ervoor gekozen om de website geheel dynamisch te maken en dat is vanwege enkele redenen: betere SEO, snellere laadtijden, schaalbaarheid en efficiëntie. Ik heb zowel meegeholpen aan de componenten voor de home pagina, blog pagina en het dynamisch maken van de about en de contact pagina. Zie hieronder: 
+Zoals ik al eerder heb verteld ben ik bezig met de nieuwe FRD website. Dit wordt gebouwd binnen Sveltekit met Storyblok als Headless CMS. We hebben ervoor gekozen om de website geheel dynamisch te maken en dat is vanwege enkele redenen: betere SEO, snellere laadtijden, schaalbaarheid en efficiëntie. Ik heb zowel meegeholpen aan de componenten voor de home pagina, blog pagina en het dynamisch maken van de about en de contact pagina. Zie hieronder: 
 
 **Home pagina**<br>
 Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zien
@@ -347,7 +347,7 @@ Voor dit component heb ik gebruik gemaakt van de SplideJS library. Op de home pa
 ```
 
 ### Toegankelijkheid
-5. De website is gebouwd met toegankelijkheid als hoge prio. Tijdens het bouwen heb ik rekening gehouden met een aantal dingen, dit zijn:
+De website is gebouwd met toegankelijkheid als hoge prio. Tijdens het bouwen heb ik rekening gehouden met een aantal dingen, dit zijn:
 1. Schrijven van semantische HTML code (zie de code bovenaan)
 2. Toegankelijke afbeelding met ALT teksten (deze worden uit Storyblok gehaald):
 ```svelte
