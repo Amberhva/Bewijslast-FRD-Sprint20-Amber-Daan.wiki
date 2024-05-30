@@ -12,7 +12,9 @@ Wanneer ik een nieuwe taak krijg toegewezen, vraag ik altijd door om nog meer du
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/9a3a3b1b-55f2-456c-8c0a-4605bde08eb0)
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/57423fba-a5d2-4e39-b169-21a29bff88c8)
 
-## Daan
+## Daan 4.3.1
+
+Elke maandag beginnen wij met een weekly stand-up, hierin vertellen wij dan vooral wat wij vorige week hebben gedaan en wat wij komende week van plan zijn om te doen. Vervolgens zijn de meetings van aparte teams, ik zelf zit dan in het customs team en in het accessibility team. Het customs team heeft elke maandag een meeting, maar het accessbility team heeft elke dinsdag een moment waarin wij samenkomen. Tijdens de customs meeting gaan wij door ons Asana bord, hierin staan allemaal taken waar wij mee bezig zijn, dit lijkt heel erg op een github projects bord. In deze meeting gaan wij dan langs alle tickets om te kijken wat de voortgang hier is. Als ik aan de beurt ben met een ticket van mij vertel ik wat ik er op dat moment nog voor heb gedaan en hoe ik dit af ga maken. Als ik niet aan de beurt ben luister ik naar wat andere hebben gedaan en spring ik in als het over iets gaat waar ik ook aan gewerkt heb.
 
 # 4.3.2 Je presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 ## Amber
