@@ -14,7 +14,14 @@ Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok.
 ### Stappenplan
 <img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/125d3e32-c6dc-4a68-9039-54ea6b62fcef" width="600" height="500">
 
-## Daan
+## Daan 4.4.2
+### Accessdash opdracht FDND
+Hier bij FRD ben ik een opdracht begonnen genaamd de Accessdash, deze opdracht hebben wij aan Joost laten zien, hij werdt hier erg enthousiast van. Hij kwam met het voorstal een misschien een opdracht te starten waar de eerste jaars van FDND aan zouden kunnen werken. Hiermee ben ik vervolgens mee aan de slag gegaan. Samen met mijn stage begeleider zijn wij gaan kijken naar wat mogelijk een opdracht zou kunnen worden voor FRD. Ik kwam met het idee om een statistics pagina te maken waarop je kan zien hoe goed je website is wat betreft toegankelijkheid, en hoe het er een paar maanden geleden mee is gegaan.
+Omdit uit te leggen heb ik de volgende Figma schetsen gemaakt.
+### Figma schetsen
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/f454c8aa-7d1c-45f8-9ab0-7e42be1eb9db)
+
+Met behulp van deze schets heb ik mijn stage begeleider duidelijk kunnen maken wat dan mijn idee was voor deze opdracht. In deze schets staat dan eerst een plek waar je precies kunt zien welke errors je heb en hoe veel het er zijn. Hieronder staat een grafiek waar uit je kan zien hoeveel errors je hebt en welke errors dit zouden zijn. Hieronder zou je in een timeline kunnen zien hoe het met je website is gegaan tijdens de afgelopen scans.
 
 # 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 ## Amber
