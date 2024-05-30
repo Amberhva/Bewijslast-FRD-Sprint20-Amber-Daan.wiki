@@ -3,10 +3,12 @@
 ### Asana
 Binnen FRD maken we gebruik van het programma Asana voor het beheren van projecttickets. Het takenbord is verdeeld in drie teams: Custom Team, Accessibility Team en Support Team. Ik maak deel uit van het Custom Team. Momenteel werk ik aan drie verschillende componenten van de nieuwe FRD-website en een ontwerp bouwen voor de Crelo website, dus de meeste van mijn tickets zijn hierop gericht.
 
+### Labelen
 Als er een ticket wordt aangemaakt, houden we eigenlijk rekening met een aantal dingen; de prioriteit van de ticket, moeilijkheidsgraad, hoever we zijn met de ticket (to be started, on-track, at risk, off track) en de hoeveelheid tijd dat je denk dat het gaat kosten. Dit zijn de labels wat verplicht ingevuld moet worden wanneer er een nieuwe ticket wordt aangemaakt. Zo weet het hele team wat de voortgang is.
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/1a4d04f5-8041-4f75-bcbf-1e8aed3e8591)
 
+### Check
 Wanneer een ticket is afgerond, verplaats je het naar 'Waiting for check by Team Lead'. Vervolgens bespreek je samen met de Team Lead van het Custom Team wat je hebt gedaan en hoe je het hebt uitgevoerd. Als alles in orde is, wordt het ticket naar 'Done' verplaatst.
 
 ### Voltooide tickets
