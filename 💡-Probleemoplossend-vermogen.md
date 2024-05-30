@@ -23,6 +23,10 @@ Omdit uit te leggen heb ik de volgende Figma schetsen gemaakt.
 
 Met behulp van deze schets heb ik mijn stage begeleider duidelijk kunnen maken wat dan mijn idee was voor deze opdracht. In deze schets staat dan eerst een plek waar je precies kunt zien welke errors je heb en hoe veel het er zijn. Hieronder staat een grafiek waar uit je kan zien hoeveel errors je hebt en welke errors dit zouden zijn. Hieronder zou je in een timeline kunnen zien hoe het met je website is gegaan tijdens de afgelopen scans.
 
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/fcf202a5-be7d-44cc-9d23-97291a2e8a5d)
+
+Hier heb ik een schets gemaakt van hoe wij hier misschien foutmeldingen voor verschillende categorieën zouden kunnen tonen. Hierin heb ik dan duidelijk kunnen maken dat wij hier misschien plaatsen wat de error precies inhoud, waar deze errors zouden voor komen & hoe je deze mogelijk zou kunnen oplossen.
+
 # 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 ## Amber
 Voor het bouwen aan de nieuwe FRD website heb ik gebruik gemaakt van enkele basis principes van het web. Enkele dingen wat ik heb gedaan zijn:
