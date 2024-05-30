@@ -52,7 +52,49 @@ Ik heb vervolgens alle divs in mijn code kunnen verwijderen op eentje na (ik had
     {/if} 
 ```
 
-## Daan
+## Daan 4.5.2
+### Webflow/Wordpress Cookie banner
+Een tijdje terug heb ik de opdracht gekregen om een cookie melding te coderen, deze code kan alleen niet helemaal gebruikt worden om werkend te zijn op webflow en wordpress. Daarom ben ik bezig geweest om meerdere cookie meldingen hier te onderzoeken en te gebruiken op hun pagina's. 
+
+### Webflow cookie op digihandig
+Ik was begonnen met het maken van een cookie melding op digihandig, deze website is gemaakt met webflow. Deze cookie melding heb ik dan gemaakt door speciaale elementen op de pagina te slepen en deze vervolgens te stijlen zodat dit bij de website van digihandig past.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/74ca3a5d-8e29-4c9a-8e2e-4dde25774dab)
+
+### Javascript webflow
+Vervolgens ben ik begonnen door javascript hierop toe te passen zodat ik cookies aan en uit zou kunnen zetten. Om de cookies te accepteren heb ik de volgende JS gebruikt. De functie setCookie stelt een cookie in met een opgegeven naam, waarde en een datum van wanneer de cookie zou gaan vervallen. Als een aantal dagen wordt opgegeven, wordt de vervaldatum berekend en aan de cookie toegevoegd; anders wordt de cookie als een sessiecookie ingesteld.
+
+```JS
+ function setCookie(name, value, days) {
+    var expires = "";
+    if (days) {
+        var date = new Date();
+        date.setTime(date.getTime() + (days*24*60*60*1000));
+        expires = "; expires=" + date.toUTCString();
+    }
+    document.cookie = name + "=" + (value || "") + expires + "; path=/";
+}
+```
+
+De functie disableCookies verwijdert alle cookies door elke cookie te splitsen, de naam ervan te bepalen en de vervaldatum in het verleden te zetten. Hierdoor worden alle cookies effectief gewist en uitgeschakeld.
+```JS
+function disableCookies() {
+    var cookies = document.cookie.split(";");
+
+    for (var i = 0; i < cookies.length; i++) {
+        var cookie = cookies[i];
+        var eqPos = cookie.indexOf("=");
+        var name = eqPos > -1 ? cookie.substr(0, eqPos) : cookie;
+        document.cookie = name + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/";
+    }
+    console.log("Cookies have been disabled.");
+}
+```
+
+### Wordpress cookie ZekerZon
+Ik heb ook voor ZekerZon een cookie melding gemaakt, deze heb ik alleen in wordpress moeten maken. Ik heb een tijdje onderzocht hoe dit precies zou moeten met wordpress, ik kwam er alleen al snel achter dat de beste manier waarschijnlijk zou zijn om een plugin te gebruiken genaamd CookieYes. Deze en andere plugins heb ik ook getest op gebied van toegankelijkheid, ik kwam er alleen al snel achter dat dit de beste optie was.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/18a3e298-f198-47d8-b323-b21377577bea)
+
+
 
 # 4.5.3 Je kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
 ## Amber
