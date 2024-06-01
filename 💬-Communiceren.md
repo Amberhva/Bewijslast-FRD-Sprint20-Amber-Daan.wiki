@@ -18,7 +18,11 @@ Wanneer ik een nieuwe taak krijg toegewezen, vraag ik altijd door om nog meer du
 Elke maandag beginnen wij met een weekly stand-up, hierin vertellen wij dan vooral wat wij vorige week hebben gedaan en wat wij komende week van plan zijn om te doen. Vervolgens zijn de meetings van aparte teams, ik zelf zit dan in het customs team en in het accessibility team. Het customs team heeft elke maandag een meeting, maar het accessbility team heeft elke dinsdag een moment waarin wij samenkomen. Tijdens de customs meeting gaan wij door ons Asana bord, hierin staan allemaal taken waar wij mee bezig zijn, dit lijkt heel erg op een github projects bord. In deze meeting gaan wij dan langs alle tickets om te kijken wat de voortgang hier is. Als ik aan de beurt ben met een ticket van mij vertel ik wat ik er op dat moment nog voor heb gedaan en hoe ik dit af ga maken. Als ik niet aan de beurt ben luister ik naar wat andere hebben gedaan en spring ik in als het over iets gaat waar ik ook aan gewerkt heb.
 
 ### Accessdash meetings 
-Elke dinsdag heb ik samen met mijn stage begeleider een meeting gehad waarin ik heb gedeeld wat mijn progressie is wat betreft de accessdash. Hier heb ik het dan bijvoorbeeld gehad 
+Elke dinsdag heb ik samen met mijn stage begeleider een meeting gehad waarin ik heb gedeeld wat mijn progressie is wat betreft de accessdash. Een voorbeeld van de dingen die we dan doen is dat wij door de designs gaan die ik heb gemaakt en hierbij kijken naar wat ik heb veranderd en dat ik daar dan feedback op kan krijgen. Dit doen wij dan door comments te plaatsen bij de dingen die aangepast moeten worden, deze comments plaats ik dan gebasseerd op wat mijn stage begeleider mij voor feedback geeft. <br>
+<img width="747" alt="image" src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/f9360632-64bf-4dda-abcd-3fae40939029">
+
+In deze comments zeggen wij dan wat er veranderd moet worden, en hoe dit er uit zou moeten zien. <br>
+<img width="295" alt="image" src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/fad8bba6-7f59-41bc-9d9c-540feee16782">
 
 # 4.3.2 Je presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 ## Amber
