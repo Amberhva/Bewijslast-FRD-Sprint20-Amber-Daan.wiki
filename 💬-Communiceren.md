@@ -24,6 +24,11 @@ Elke dinsdag heb ik samen met mijn stage begeleider een meeting gehad waarin ik 
 In deze comments zeggen wij dan wat er veranderd moet worden, en hoe dit er uit zou moeten zien. <br>
 <img width="295" alt="image" src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/fad8bba6-7f59-41bc-9d9c-540feee16782">
 
+### Nieuwe feature accessdash
+Tijdens een meeting over de Accessdash kwam Robbin met het idee om een soort chat functie toetevoegen zodat mensen hulp kunnen vragen over toegankelijkheid op hun website als ze denken dat het nodig is. Hiervoor heb ik 2 snellen schetsen gemaakt om te kijken of ik begreep wat hij bedoeld. In de eerste schets is een simpele chat room te zien waar je vragen kan stellen, dit was niet helemaal wat hij bedoelde dus heb ik nog een schets daaronder gemaakt. In de onderste schets heb ik een versie gemaakt waarin je een adviesrapport kunt aanvragen, hierin kon je dan een rapport aanvragen of een afspraak inplannen. Dit was precies wat Robbin bedoelden dus kon ik verder om dit in de hi-fi versie te zetten. 
+<img width="1030" alt="image" src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/95d5fe11-66cd-4039-84e0-3e22b445bfda">
+
+
 # 4.3.2 Je presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 ## Amber
 Ik kreeg voor het onderstaande component de taak om dit te bouwen binnen Sveltekit & Storyblok. Ik heb het component eerst statisch gebouwd binnen Sveltekit. Het idee was eerst om voor elke cursor een animatie af te laten spelen, met de bedoeling dat het lijkt alsof het een cursor is wat over het scherm beweegt. Elke cursor had dan zijn eigen beweging. Ik heb dit als eerst gebouwd maar vond het er persoonlijk erg druk uitzien. Ik heb dus gezocht naar een passende animatie voor de cursors. Toen kwam ik de [CSS Tricks | Scroll Animation](https://css-tricks.com/books/greatest-css-tricks/scroll-animation/) tegen, en dacht dat het perfect zou zijn voor de cursors.
