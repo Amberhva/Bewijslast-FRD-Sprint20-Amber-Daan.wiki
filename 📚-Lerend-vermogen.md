@@ -144,7 +144,7 @@ Zoals je kunt zien aan de HTML hieronder is de nav bar niet heel speciaal wat di
 </header>
 ```
 
-### Hulp Rowin
+### Hulp Rowin JS
 Rowin heeft mij uiteindelijk dus kunnen helpen met het schrijven van de javascript. 
 Met deze javascript word de functie gemaakt waarmee je de overlay dan uit en aan mee kan zetten, dit zorgt er dan dus eigenlijk voor dat als hij active is hij op display block word gezet.
 ```JS
@@ -159,4 +159,75 @@ function toggleOverlay() {
       navOverlayButtonOpened.style.display = 'block';
       console.log("Gesloten");
     }
+```
+
+### Hulp Rowin CSS
+Rowin heeft mij ook nog kunnen helpen met wat CSS dingen, zoals het maken van de speciale button op de pagina. In deze button zit een animatie die de hele tijd afspeelt. 
+
+Hij heeft mij kunnen helpen met het aanpassen van wat stukken van deze code en het toevoegen van wat nieuwe dingen. hij heeft mij dan verteld hoe hij deze code zou maken en heeft wat stukken gestuurd van hoe hij dit eerder heeft geprobeerd. Aan de hand van zijn uitleg heb ik dan dus de volgende button met animatie kunnen maken.
+https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/56d06027-7e31-4df3-832c-d603a5d3b074
+```CSS
+.get-in-touch {
+    padding: 0.55em 0.75em;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    background-color: var(--color-dark);
+    background-image: linear-gradient(rgba(25, 25, 25, .95), rgba(25, 25, 25, .95)), url("https://assets-global.website-files.com/6230868ca5c2a57d0949cff8/630babb964f09a56fcf4e82a_noiselayer.png");
+    border-radius: 0.5em;
+  }
+
+  .get-in-touch::before,
+  .get-in-touch::after {
+    content: '';
+    position: absolute;
+    inset: calc(var(--border-width) * -1);
+    background-image: conic-gradient(
+      from var(--border-gradient-angle),
+      var(--gradient-color-black-35),
+      var(--gradient-color-black-35),
+      var(--gradient-color-black-35),
+      var(--gradient-color-black-35),
+      var(--gradient-color-black-35),
+      var(--gradient-color-black-35),
+      var(--gradient-color-black-35),
+      var(--gradient-color-lightblue-2),
+      var(--gradient-color-lightblue-2),
+      var(--gradient-color-lightblue-2),
+      var(--gradient-color-lightblue-2),
+      var(--gradient-color-lightblue),
+      var(--gradient-color-white),
+      var(--gradient-color-white)
+    );
+    background-size: 200% 100%;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    border-radius: calc(0.5em + var(--border-width));
+    animation: rotation-glow 8s linear infinite;
+    animation-play-state: running;
+    transition: --gradient-color-black-35 750ms, --gradient-color-lightblue 750ms, --gradient-color-white 750ms, --gradient-color-lightblue-2 750ms;
+    z-index: -1;
+    will-change: transform; /* IMPROVE PERFORMANCE */
+  }
+
+  main.scan-completed .get-in-touch::before,
+  main.scan-completed .get-in-touch::after {
+    animation-play-state: running;
+  }
+
+  .get-in-touch:hover::before,
+  .get-in-touch:hover::after {
+    --gradient-color-white: #FFFFFF;
+    --gradient-color-black-35: #22FFF2;
+    --gradient-color-lightblue: #FFFFFF;
+    --gradient-color-lightblue-2: #22FFF2;
+  }
+
+  .get-in-touch::after {
+    filter: blur(var(--filter-blur-less));
+    opacity: 0.45;
+  }
+
+}
 ```
