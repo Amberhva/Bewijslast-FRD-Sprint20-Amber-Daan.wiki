@@ -106,3 +106,57 @@ Ik had echt geen idee hoe ik dit zou moeten doen, en mijn collega Rowin is erg g
 https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/7dd0d9a8-4476-4e67-a32d-4a6fade52be7
  
 ## Daan 4.5.3
+### Nav bar nieuwe home page
+Ik heb voor de nieuwe home page van FRD de nav bar mogen coderen, buiten de styling om is dit een relatief simpele nav bar. Er wordt alleen een klein beetje javascript gebruikt om het werkend te maken op mobile.
+
+Zoals je kunt zien aan de HTML hieronder is de nav bar niet heel speciaal wat dit betreft, helemaal onder aan in de code staat een stuk dat standaard op display none staat. Als je scherm op een bepaalde width voor mobile komt verschijnt deze dan weer.
+```HTML
+<header use:storyblokEditable={blok} bind:this={header} class={isActive ? 'active' : ''}>
+  <div class="spacer"></div>
+  <nav class="nav">
+    <input type="checkbox" id="nav-check">
+    <div class="nav-header">
+      <div class="nav-title">
+        <a href="/" class="clickable">
+          <img src="/assets/branding/future-ready-design_logo.svg" alt="Future Ready Design logo">
+        </a>
+      </div>
+    </div>
+    <section class="nav-links">
+      <a href="/about" class="link" on:click={toggleOverlay}>Onze filosofie</a>
+      <!-- <a href="/projects" class="link" on:click={toggleOverlay}>Ons werk</a> -->
+      <a href="/accessibility" class="link" on:click={toggleOverlay}>Toegankelijkheid</a>
+      <a href="/blog" class="link" on:click={toggleOverlay}>Blog</a>
+      <a href="/contact" class="get-in-touch link" on:click={toggleOverlay}>Kom in contact</a>
+    </section>
+
+    <section class="available">
+        <span> <!-- PULSATE --> </span>
+        Beschikbaar
+    </section>
+
+    <button class="nav-btn button button-tertiary" on:click={toggleOverlay}>
+        <img src="/assets/icons/menu.svg" alt="Menu icon">
+        <span bind:this={navOverlayButtonClosed}>Menu</span>
+        <span bind:this={navOverlayButtonOpened} style="display: none;">Sluiten</span>
+    </button>
+  </nav>
+</header>
+```
+
+### Hulp Rowin
+Rowin heeft mij uiteindelijk dus kunnen helpen met het schrijven van de javascript. 
+Met deze javascript word de functie gemaakt waarmee je de overlay dan uit en aan mee kan zetten, dit zorgt er dan dus eigenlijk voor dat als hij active is hij op display block word gezet.
+```JS
+function toggleOverlay() {
+    isActive = !isActive;
+    if (header.classList.contains('active')) {      
+      navOverlayButtonClosed.style.display = 'block';
+      navOverlayButtonOpened.style.display = 'none';
+      console.log("Open");
+    } else {
+      navOverlayButtonClosed.style.display = 'none';
+      navOverlayButtonOpened.style.display = 'block';
+      console.log("Gesloten");
+    }
+```
