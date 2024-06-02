@@ -165,7 +165,10 @@ function toggleOverlay() {
 Rowin heeft mij ook nog kunnen helpen met wat CSS dingen, zoals het maken van de speciale button op de pagina. In deze button zit een animatie die de hele tijd afspeelt. 
 
 Hij heeft mij kunnen helpen met het aanpassen van wat stukken van deze code en het toevoegen van wat nieuwe dingen. hij heeft mij dan verteld hoe hij deze code zou maken en heeft wat stukken gestuurd van hoe hij dit eerder heeft geprobeerd. Aan de hand van zijn uitleg heb ik dan dus de volgende button met animatie kunnen maken.
-https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/56d06027-7e31-4df3-832c-d603a5d3b074
+
+https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/f126fde5-92b1-478e-8493-d41cf990daeb
+
+
 ```CSS
 .get-in-touch {
     padding: 0.55em 0.75em;
