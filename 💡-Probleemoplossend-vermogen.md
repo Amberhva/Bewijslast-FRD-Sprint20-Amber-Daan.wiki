@@ -645,3 +645,15 @@ article:nth-of-type(even) {
     }
 }
 ```
+
+### CMS
+Ook heb ik hier dan gebruik gemaakt met een CMS, namelijk Storyblok, wij hebben dit framework gekozen omdat deze het makkelijk voor ons maakt om data aantepassen stel deze moet veranderd worden of er moet iets worden toegevoegd. Ik heb zelf niet de connectie hoeven leggen tussen de sveltekit en de CMS, dat had Amber namelijk al gedaan. Ik ben wel bezig geweest om data op te halen uit de Storyblok CMS.
+
+### Tools
+Om dit allemaal te bereiken heb ik dan dus tools gebruikt zoals:
+1. Vs code
+2. Figma
+3. Github
+4. NPM
+5. SCSS
+6. Storyblok
