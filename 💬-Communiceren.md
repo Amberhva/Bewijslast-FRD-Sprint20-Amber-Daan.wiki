@@ -41,7 +41,7 @@ Uiteindelijk vertelde Rowin me ook dat de scroll animatie ook heel vet zou zijn 
 
 <img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/a7998b2a-28ff-4011-80c5-ae62a54a3f88" width="600" height="300">
 
-## Daan
+## Daan 4.3.2
 
 # 4.3.3 Je documenteert op professionele wijze en bespreekt voortgang met belanghebbenden. 
 ## Amber
@@ -61,7 +61,7 @@ Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze t
 
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/5faf03a5-8ed3-4707-9035-d4644d8c9ef8)
 
-## Daan
+## Daan 4.3.3
 ### Commit messages
 
 ### Clockify
