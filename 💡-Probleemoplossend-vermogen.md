@@ -408,4 +408,4 @@ Tijdens mijn stage zijn er een aantal tools die ik heb gebruikt. Dit zijn:
 6. Figma
 7. GitHub
 
-## Daan
+## Daan 4.4.3
