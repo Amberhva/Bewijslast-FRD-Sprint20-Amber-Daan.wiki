@@ -63,6 +63,9 @@ Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze t
 
 ## Daan 4.3.3
 ### Pull request
+Hieronder staat een voorbeeld van de manier waarop ik mijn pull request heb geschreven voor de dingen die ik heb gemaakt voor de nieuwe website. Ik begin altijd met een simpel stukje waarin ik vertel wat de dingen zijn die ik heb toegepast. Vervolgens ga ik wat meer in dept over wat de veranderingen of toevoegingen zijn en of er nog iets meet moet gebeuren of dat ze al helemaal klaar zijn. Hierna plaats ik wat screenshots van de dingen die ik heb gemaakt. Als er nog andere dingen zijn die hiervoor niet genoemd zijn noem ik die onder de screenshots.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/242b2114-deca-461e-955e-10d383921cfe)
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/87d74430-3c24-4614-b001-8d3e3072572e)
 
 ### Clockify
 Hier bij FRD houden wij onze uren bij met clockify, dit is een hele handige tool waarmee wij een timer kunnen zetten van wanneer wij aan het werk zijn en wat wij op dat moment aan het doen zijn. Hiermee kan het dan dus helpen om iedereen te laten zien waarmee wij bezig zijn.
