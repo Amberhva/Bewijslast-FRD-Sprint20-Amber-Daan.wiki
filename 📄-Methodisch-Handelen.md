@@ -37,7 +37,7 @@ Hieronder staat de planning voor de accessdash die ik heb gemaakt. deze planning
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
 ### Amber
-### Daan
+### Daan 4.1.2
 
 # 4.1.3. Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ## Amber
