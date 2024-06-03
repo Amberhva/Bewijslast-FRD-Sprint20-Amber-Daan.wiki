@@ -409,3 +409,239 @@ Tijdens mijn stage zijn er een aantal tools die ik heb gebruikt. Dit zijn:
 7. GitHub
 
 ## Daan 4.4.3
+Ik ben druk bezig geweest met het maken van verschillende componenten die gebruikt zouden moeten worden voor de nieuwe website. Hier heb ik gebruik gemaakt van enkele basis principes zoals:
+### Semantische HTML
+Semantische HTML is erg belangrijk voor dingen zoals toegankelijkheid, dit is ook erg belangrijk zodat je gemakkelijk je code terug zou kunnen lezen. Daarom ben ik bezig geweest om mijn HTML zo semantisch mogelijk te maken. Zie een voorbeeld hieronder:
+```HTML
+<section class="heading-container wrapper-large" use:storyblokEditable={blok}>
+    <h2>{blok.title}</h2>
+</section>
+
+<section class="content-container wrapper-large">
+    {#each blok.projects as listItem}
+        <article class="left-container">
+            <section class="image-container">
+                <img src={listItem.image.filename} alt={listItem.image.alt}>
+            </section>
+            <section class="text-container">
+                <h4>{listItem.subtitle}</h4>
+                <h3>{listItem.title}</h3>
+                <p>{listItem.text}</p>
+                <a href={listItem.button_link.cached_url} class="button button-quaternary">
+                    <span>{listItem.button_text}</span>
+                    <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.58203 11H17.4154" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M11 4.5835L17.4167 11.0002L11 17.4168" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </section>
+        </article>
+    {/each}
+
+    {#if blok.button_text}
+        <section class="button-container">
+            <a href={blok.button_link.cached_url} class="button button-primary">
+                <span>{blok.button_text}</span>
+                <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.58203 11H17.4154" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M11 4.5835L17.4167 11.0002L11 17.4168" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </section>
+    {/if}
+</section>
+```
+### Global CSS
+Bij het maken van deze website hebben wij een global CSS aangemaakt, in deze CSS staan vaste dingen die bij elk component gebruikt zouden moeten worden. Hier staan dingen zoals Kleuren, Buttons & containers.
+```js
+// Importeer het juiste css bestand
+import '/src/styles/global.css';
+```
+
+### SCSS
+Toen wij wouden gaan beginnen met het coderen van de nieuwe website zijn wij bij elkaar gekomen om te kijken hoe wij van plan waren dit aantepakken. Hier hebben wij het dan gehad over hoe wij onze semantische HTML gingen schrijven, dat wij van plan waren om een Global CSS te gebruiken voor herhalenden punten. Wat vooral uit dit gesprek kwam is dat wij van plan waren om SCSS te gaan gebruiken, SCSS is een verbeterde versie van CSS die je helpt om gemakkelijker en efficiënter stijlen voor websites te schrijven. Scss kan er ook voor zorgen dat je minder classes hoeft te gebruiken. Hieronder staat een voorbeeld van wat SCSS die ik heb gemaakt:
+```scss
+.heading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7.5em;
+
+    h2 {
+        font-size: 2.5em;
+        margin-bottom: 0.5rem;
+    }
+}
+
+.content-container {
+    // max-width: 1200px;
+    margin: 3em auto 3em; 
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    color: var(--color-white);
+    gap: 6.25em;
+
+    .button-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: -2.5em;
+    }
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+
+    h4 {
+        margin-bottom: .25em;
+        font-weight: 300;
+        font-size: 1em;
+        font-family: var(--font-degular);
+        color: var(--color-white-45);
+    }
+
+    h3 {
+        font-size: 1.8em;
+        margin-bottom: .6em;
+    }
+
+    p {
+        margin-bottom: 1em;
+        font-size: 1em;
+        color: var(--color-white-45);
+    }
+
+}
+
+// .left-container {
+article {
+    display: flex;
+    flex-direction: row;
+
+    .image-container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start; 
+
+        img {
+            border-radius: 1em;
+            max-width: 22.5em;
+        }
+    }
+
+    .text-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start; 
+        padding: 0 0.5em;
+    }
+}
+
+// .right-container {
+article:nth-of-type(even) {
+    display: flex;
+    flex-direction: row-reverse; 
+    // margin-top: 5em; 
+
+    h4 {
+        align-self: flex-start;
+    }
+
+    button {
+        align-self: flex-start;
+    }
+
+    .image-container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end; 
+    }
+
+    .text-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start; 
+        padding: 0 0.5em;
+    }
+}
+
+article:nth-of-type(odd) {
+    flex-direction: row; 
+}
+
+article:nth-of-type(even) {
+    flex-direction: row-reverse; 
+    
+    .image-container {
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+    }
+}
+
+.image-container, .text-container {
+    flex: .75;
+}
+
+.image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1em;
+    max-width: 30em;
+}
+
+.text-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 1em;
+}
+
+@media (max-width: 900px) {
+    .content-container {
+        align-items: center;
+        text-align: left;
+
+        .button-container {
+            margin-top: 2em;
+        }
+    }
+
+    article {
+        flex-direction: column;
+        // max-width: 600px;
+    }
+
+    .image-container img, .text-container {
+        width: 100%;
+    }
+
+
+    .heading-container {
+
+        h2 {
+            font-size: 2.25em;
+        }
+    }
+
+    .content-container {
+        margin: 0;
+    }
+
+    h4 {
+        margin-top: 1em;
+    }
+}
+```
