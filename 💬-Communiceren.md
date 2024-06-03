@@ -42,6 +42,14 @@ Uiteindelijk vertelde Rowin me ook dat de scroll animatie ook heel vet zou zijn 
 <img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/a7998b2a-28ff-4011-80c5-ae62a54a3f88" width="600" height="300">
 
 ## Daan 4.3.2
+### FDND opdracht
+Bij FRD ben ik bezig geweest om een opdracht te maken voor een paar eerste jaars studenten. Hier heb ik ervoor gekozen dat ze een statistieken pagina zouden kunnen gaan maken. Op deze pagina zou je dan moeten kunnen zien hoeveel errors je hebt, welke errors dit zijn & hoe je website er nu en in de afgelopen maanden voor staat.
+
+### Gemaakte designs
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/e8b0bd5f-625d-413b-8177-3697d7e096fc)
+
+### Figma tips
+Ik heb ook ene figma gemaakt waarin de designs staan voor de FDND studenten, in deze designs staan alleen ook wat pijlen met wat extra informatie van hoe wij willen dat bepaalde stukken eruit komen te zien en zouden kunnen werken. Hier staat ook nog een kleine samenvatting van wat de opdracht is en wat de accessdash is. [Figma](https://www.figma.com/design/7MRqNISwfDsh8aolpEaTjl/FDND-opdracht-AccessDash-Scan-Results?node-id=0-1&t=qx4hmg3lZuVg9dia-0)
 
 # 4.3.3 Je documenteert op professionele wijze en bespreekt voortgang met belanghebbenden. 
 ## Amber
