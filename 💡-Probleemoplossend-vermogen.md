@@ -1,6 +1,6 @@
 # 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
 ## Amber
-## Daan
+## Daan 4.4.1
 
 # 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ## Amber
