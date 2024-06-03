@@ -649,6 +649,26 @@ article:nth-of-type(even) {
 ### CMS
 Ook heb ik hier dan gebruik gemaakt met een CMS, namelijk Storyblok, wij hebben dit framework gekozen omdat deze het makkelijk voor ons maakt om data aantepassen stel deze moet veranderd worden of er moet iets worden toegevoegd. Ik heb zelf niet de connectie hoeven leggen tussen de sveltekit en de CMS, dat had Amber namelijk al gedaan. Ik ben wel bezig geweest om data op te halen uit de Storyblok CMS.
 
+### Storyblok data ophalen 
+Ik ben bezig geweest om data optehalen uit de storyblok. Deze data heb ik opgeroepen in de HTML. Hier is een voorbeeld: 
+```HTML
+<section class="story-container wrapper-large" use:storyblokEditable={blok}>
+    <img src={blok.image.filename} alt={blok.image.alt}>
+  <div>
+    <h3>{blok.subtitle}</h3>
+    <p>“{blok.quote}”</p>
+    <a href={blok.button_link.cached_url} class="button button-tertiary">
+      <span>{blok.button_text}</span> 
+      <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+        <path d="M4.58203 11.5H17.4154" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M11 5.08331L17.4167 11.5L11 17.9166" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+</section>
+```
+Hier haal ik de titel, de image & de tekst in de knop uit Storyblok.
+
 ### Tools
 Om dit allemaal te bereiken heb ik dan dus tools gebruikt zoals:
 1. Vs code
