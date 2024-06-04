@@ -64,9 +64,9 @@ _Afbeelding 1_<br>
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/40582e7b-c81e-4a28-a8a1-0774ea351440)
 
 ### Clockify
-Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier selecteer je dan aan welk project je hebt gewerkt en zet je in de omschrijving wat je hebt gedaan. Ik probeer altijd zo uitgebreid mogelijk te omschrijven wat ik heb gedaan die dag en hoeveel uur ik daaraan bezig ben geweest. Zie afbeelding 3.
+Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier selecteer je dan aan welk project je hebt gewerkt en zet je in de omschrijving wat je hebt gedaan. Ik probeer altijd zo uitgebreid mogelijk te omschrijven wat ik heb gedaan die dag en hoeveel uur ik daaraan bezig ben geweest. Zie afbeelding 2.
 
-_Afbeelding 3_<br>
+_Afbeelding 2_<br>
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/03a6be58-139f-42a1-b82a-42895a286952)
 
 ### Weekly stand-up
