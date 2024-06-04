@@ -104,7 +104,51 @@ Ik heb ook voor ZekerZon een cookie melding gemaakt, deze heb ik alleen in wordp
 ### Team cursors component
 Ik werk momenteel nog steeds aan de nieuwe website, maar dit keer mocht ik werken aan drie verschillende componenten. Eentje daarvan was een component waar je de cursors ziet van elke werknemer binnen FRD. Deze cursors heb ik uiteindelijk geanimeerd van binnen naar buiten zodat ze om de tekst heen als een cirkel komen te staan wanneer de gebruiker scrolt. Daarnaast had de designer het idee om de cursor van de gebruiker zelf te veranderen in 'You?' wanneer de cursor in de sectie komt. 
 
-Ik had echt geen idee hoe ik dit zou moeten doen, en mijn collega Rowin is erg goed in Javascript. Dus ik ben naar hem toe gegaan om te vragen hoe ik dit het beste kan aanpakken. Hij gaf me uiteindelijk de tip om een functie te maken waar er word gecheckt of de muis in de sectie is, als dit zo is laat dan de class zien. Wanneer de muis de sectie verlaat, maak de class weer hidden. Hij had me ook een project als voorbeeld laten zien wat hij had gemaakt voor school. Dit heeft me ook geholpen om een beter inzicht te krijgen. Uiteindelijk heb ik de functie kunnen toepassen. Zie hieronder: 
+### on:mousemove functie
+Ik had echt geen idee hoe ik dit zou moeten doen, en mijn collega Rowin is erg goed in Javascript. Dus ik ben naar hem toe gegaan om te vragen hoe ik dit het beste kan aanpakken. Hij gaf me uiteindelijk de tip om een functie te maken waar er word gecheckt of de muis in de sectie is, als dit zo is laat dan de class zien. Wanneer de muis de sectie verlaat, maak de class weer hidden. Hij had me ook een project als voorbeeld laten zien wat hij had gemaakt voor school. Dit heeft me ook geholpen om een beter inzicht te krijgen. Uiteindelijk heb ik de functie kunnen toepassen. Zie hieronder de code en het resultaat: 
+```js
+// Definieer de variabele buiten de onMount
+    let cursorEffectSection;
+
+    // Voer de code uit wanneer de component is ingeladen
+    onMount(() => {
+        // Selecteer het element met de id 'cursor-effect' nadat de component is ingeladen
+        // cursorEffectSection = document.getElementById('cursor-effect');
+
+        // Voeg een event listener toe voor wanneer de muis de sectie binnenkomt
+        cursorEffectSection.addEventListener('mouseenter', () => {
+            // Selecteer het element met de id 'you'
+            const youElement = document.getElementById('you');
+            // Verander de opacity van het 'you'-element naar 1 wanneer de muis de sectie binnenkomt
+            youElement.style.opacity = 1;
+        });
+
+        // Voeg een event listener toe voor wanneer de muis de sectie verlaat
+        cursorEffectSection.addEventListener('mouseleave', () => {
+            // Selecteer het element met de id 'you'
+            const youElement = document.getElementById('you');
+            // Verander de opacity van het 'you'-element naar 0 wanneer de muis de sectie verlaat
+            youElement.style.opacity = 0;
+        });
+    }); 
+</script>
+
+<section id="cursor-effect" on:mousemove={getCursor} bind:this={cursorEffectSection} use:storyblokEditable={blok}>
+
+    <!-- <div id="you-card"><p>You?</p></div> -->
+    
+    <h2>{blok.title}</h2>
+    <div class="underline"></div>
+
+    <!-- YOU? -->
+    <div id="you">
+        <svg width="25" height="32" viewBox="0 0 25 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.90529 31.2229L0 3.52652L23.651 20.0799L11.5249 22.2079L11.2091 22.4418L4.90529 31.2229Z" fill="white"/>
+            <path d="M2.46484 7.37705L5.89854 26.7645L10.2064 20.8325L10.3489 20.629L19.1837 19.0785L2.46484 7.37705Z" fill="#21DBD0"/>
+        </svg>
+        <span>You?</span>
+    </div>
+```
 
 https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/7dd0d9a8-4476-4e67-a32d-4a6fade52be7
  
