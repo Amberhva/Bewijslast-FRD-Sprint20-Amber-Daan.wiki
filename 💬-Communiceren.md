@@ -57,19 +57,28 @@ Ik heb ook ene figma gemaakt waarin de designs staan voor de FDND studenten, in 
 # 4.3.3 Je documenteert op professionele wijze en bespreekt voortgang met belanghebbenden. 
 ## Amber
 
-### Commit naar de branch
-Omdat we bezig zijn met het bouwen van de nieuwe FRD website, werken we allemaal binnen 1 project, maar wel ieder op zijn/haar eigen branch. Dit is om merge conflicten te voorkomen. Wanneer ik veranderingen heb gemaakt aan de componenten waar ik aan gewerkt heb, push ik dit naar mijn eigen branch met een nuttige titel en een omschrijving van wat ik heb gedaan. Dit is niet alleen duidelijk voor mij wanneer ik een commit terug wil gaan als een foutje is, maar zo weten mijn collega's ook waar ik mee bezig ben geweest wanneer we onze branches mergen naar de dev branch. 
+### Pull Request naar de juiste branch
+Zie hieronder een voorbeeld van hoe ik een pull request heb gemaakt naar de juiste branch. Ik probeer altijd een gedetailleerd mogelijke omschrijving mee te geven zodat dit ook helder is voor mijn collega's. Ik leg eerst uit om welke componenten het gaat. Dan schrijf ik daaronder wat ik precies heb gedaan per component. Zie afbeelding 1/
 
+__Afbeelding 1__
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/40582e7b-c81e-4a28-a8a1-0774ea351440)
+
+### Commit naar de branch
+Omdat we bezig zijn met het bouwen van de nieuwe FRD website, werken we allemaal binnen 1 project, maar wel ieder op zijn/haar eigen branch. Dit is om merge conflicten te voorkomen. Wanneer ik veranderingen heb gemaakt aan de componenten waar ik aan gewerkt heb, push ik dit naar mijn eigen branch met een nuttige titel en een omschrijving van wat ik heb gedaan. Dit is niet alleen duidelijk voor mij wanneer ik een commit terug wil gaan als een foutje is, maar zo weten mijn collega's ook waar ik mee bezig ben geweest wanneer we onze branches mergen naar de dev branch. Zie afbeelding 2.
+
+__Afbeelding 2__
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/833734a0-e71b-4cf4-9d1b-739ae0b62511)
 
 ### Clockify
-Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier selecteer je dan aan welk project je hebt gewerkt en zet je in de omschrijving wat je hebt gedaan. Ik probeer altijd zo uitgebreid mogelijk te omschrijven wat ik heb gedaan die dag en hoeveel uur ik daaraan bezig ben geweest.
+Daarnaast moet ik mijn uren bijhouden binnen het programma Clockify. Hier selecteer je dan aan welk project je hebt gewerkt en zet je in de omschrijving wat je hebt gedaan. Ik probeer altijd zo uitgebreid mogelijk te omschrijven wat ik heb gedaan die dag en hoeveel uur ik daaraan bezig ben geweest. Zie afbeelding 3.
 
+__Afbeelding 3__
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/03a6be58-139f-42a1-b82a-42895a286952)
 
 ### Weekly stand-up
-Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze tickets met elkaar bespreken. Zijn er problemen waar we tegenaan lopen? Kan iedereen verder? Ik probeer ook altijd mijn teamlead op de hoogte te stellen van waar ik mee bezig ben. Wanneer ik iets heb gepushed naar GitHub, of iets heb gedaan die dag waar hij om vroeg, dan communiceer ik dit altijd door.
+Ook houden we elke maandag een weekly stand-up waarin we de voortgang van onze tickets met elkaar bespreken. Zijn er problemen waar we tegenaan lopen? Kan iedereen verder? Ik probeer ook altijd mijn teamlead op de hoogte te stellen van waar ik mee bezig ben. Wanneer ik iets heb gepushed naar GitHub, of iets heb gedaan die dag waar hij om vroeg, dan communiceer ik dit altijd door. Zie afbeelding 4.
 
+__Afbeelding 4__
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/5faf03a5-8ed3-4707-9035-d4644d8c9ef8)
 
 ## Daan 4.3.3
