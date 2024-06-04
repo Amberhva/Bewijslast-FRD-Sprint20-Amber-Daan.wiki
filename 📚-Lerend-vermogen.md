@@ -3,12 +3,17 @@
 ### Future Ready Design - Stage
 Tijdens mijn stage bij FRD heb ik tot nu toe erg veel geleerd. Omdat ik de keuze heb gemaakt om me eigen aan te sluiten bij het Customs Team, heb ik veel meer geleerd over coderen. Ik heb vooral erg veel geleerd over Storyblok. Ik heb veel zelfstandig onderzoek moeten doen naar hoe Storyblok werkt en hoe ik eigenlijk een webpagina bouw met verschillende blokken. Ik heb vooral veel onderzoek moeten doen naar hoe ik een website bouw aan de hand van een slug. Daarnaast willen we de nieuwe FRD website tweetalig maken. Hier heb ik ook onderzoek naar gedaan naar hoe we dit zouden kunnen bereiken binnen Storyblok. Daarnaast heb ik ook erg veel geleerd over Sveltekit. Ik heb hier op school natuurlijk ook mee gewerkt, maar niet zoveel als ik had gewild. Tijdens mijn stage mocht ik er helemaal in duiken.
 
+### Wordpress & Elementor
 Omdat ik ook werk aan het bouwen van een nieuwe pagina voor de Crelo website, heb ik meer kennis over Wordpress en Elementor. Mijn collega Yunus heeft veel verstand met het bouwen van websites binnen Wordpress en Elementor, dus ik heb dan ook van hem geleerd hoe je een hele nieuwe webpagina opzet en je custom code kan gebruiken om bepaalde elementen te bouwen.
 
 ### Op de hoogte blijven
 Ook ben ik geabonneerd op veel verschillende nieuwsbrieven om op de hoogte te blijven van de laatste nieuwtjes binnen Frontend Development & Design. Enkele waar ik op geabonneerd ben zijn: Frontend Focus, CSS Weekly, Friday Front-end, Javascript Weekly, Web design Weekly. Als ik in de trein zit, onderweg of terug van waar ik naartoe ben geweest, dan lees ik deze nieuwbrieven door om up to date te blijven. Als het voor mij nuttig is, dan pas ik de nieuwe technieken toe binnen mijn project. 
 
-Daarnaast heb ik het boek gekocht van You Don't Know JS! omdat ik merk dat mijn Javascript niet geweldig is en daar graag op wil verbeteren.
+### You Don't Know JS!
+Bij mijn midterm assessment kreeg ik als tip om het boek You Don't Know JS! te gaan lezen. Ik had aangegeven dat ik nog steeds moeite heb met het begrijpen van JS. Ik heb besloten om uiteindelijk het boek te kopen. Ik heb het boek gelezen en het heeft me zeker geholpen om JS beter te begrijpen. JS code gaat me beter af dan voorheen en nu is het alleen nog een kwestie van oefenen, oefenen, oefenen!
+
+### Eigen ontwikkeling
+Ik heb aan het begin van mijn stage bewust gekozen om aan te sluiten bij het Customs Team. Ik wilde mijn codeer vaardigheden sterk verbeteren. Voordat ik met stage begon, voelde ik me minder zeker in coderen, terwijl mijn vaardigheden in design naar mijn mening prima is. Daarom besloot ik dat het tijd was voor verandering en wilde ik mijn vaardigheden in coderen verbeteren. Ik voel me nu veel zelfverzekerder als het gaat om coderen, en ik vind het ook steeds leuker om te doen.  
 
 ## Daan 4.5.1
 ### bevindingen van FRD
