@@ -58,7 +58,7 @@ Ik heb ook ene figma gemaakt waarin de designs staan voor de FDND studenten, in 
 ## Amber
 
 ### Pull Request naar de juiste branch
-Zie hieronder een voorbeeld van hoe ik een pull request heb gemaakt naar de juiste branch. Ik probeer altijd een gedetailleerd mogelijke omschrijving mee te geven zodat dit ook helder is voor mijn collega's. Ik leg eerst uit om welke componenten het gaat. Dan schrijf ik daaronder wat ik precies heb gedaan per component. Zie afbeelding 1/
+Zie hieronder een voorbeeld van hoe ik een pull request heb gemaakt naar de juiste branch. Ik probeer altijd een gedetailleerd mogelijke omschrijving mee te geven zodat dit ook helder is voor mijn collega's. Ik leg eerst uit om welke componenten het gaat. Dan schrijf ik daaronder wat ik precies heb gedaan per component. Zie afbeelding 1.
 
 _Afbeelding 1_<br>
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/40582e7b-c81e-4a28-a8a1-0774ea351440)
