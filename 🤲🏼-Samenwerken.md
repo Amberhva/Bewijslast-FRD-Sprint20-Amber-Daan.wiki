@@ -1,6 +1,6 @@
 # 4.2.1 Je werkt in teams, reflecteert op efficiëntie en effectiviteit en stuurt bij waar nodig.
 ## Retrospect
-Elke maand houden we binnen FRD een retrospect. Tijdens de retrospect blikken we terug op onze prestaties van de afgelopen maand. Tijdens de retrospect worden vier vragen gesteld, dit zijn; wat ging goed? Wat ging minder goed? Wat hebben we geleerd en welke acties ondernemen we? Deze vragen beantwoorden we allemaal door een FigJam te maken waar iedereen post-it notes plaatst met hun antwoorden op de vraag. Nadat iedereen klaar is met het plaatsen van post-it notes, bespreken we gezamenlijk elke post-it note.
+Elke maand houden we binnen FRD een retrospect. Tijdens de retrospect blikken we terug op onze werkzaamheden van de afgelopen maand. Tijdens de retrospect worden vier vragen gesteld, dit zijn; wat ging goed? Wat ging minder goed? Wat hebben we geleerd en welke acties ondernemen we? Deze vragen beantwoorden we allemaal door een FigJam te maken waar iedereen post-it notes plaatst met hun antwoorden op de vraag. Nadat iedereen klaar is met het plaatsen van post-it notes, bespreken we gezamenlijk elke post-it note.
 
 <img width="5344" alt="Future Ready Design 2024" src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/cf51ae1e-14d4-4483-82af-7d1449470496">
 
