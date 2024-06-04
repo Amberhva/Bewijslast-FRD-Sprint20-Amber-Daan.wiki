@@ -4,6 +4,7 @@
 
 # 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ## Amber
+### Toelichting schetsen
 Ik heb voor mij en mijn collega's speciaal een schets gemaakt van hoe Storyblok in elkaar zit. Ik wist nog dat toen ik net begon met het werken binnen Storyblok, dat de documentatie niet bepaald duidelijk was voor mij. Dus ik dacht ik maak een schets en hou het simpel zodat mijn collega's en ik hierop terug kunnen vallen indien nodig.
 
 Ik leg eigenlijk uit wat de begrippen zijn die worden gebruikt binnen Storyblok. Ik leg dus uit wat een Story is, welke verschillende blokken er zijn binnen Storyblok en waar elke voor staat, en wat de field types zijn. Daan heeft ook mee gewerkt aan de nieuwe FRD website en daar moest hij ook met Storyblok werken. Ik heb Daan deze schets laten zien en voor hem werden deze begrippen een stuk makkelijker om te begrijpen. Hij kon ook vrij snel aan de slag met zijn pagina dynamisch maken binnen Storyblok. Daarnaast heb ik ook een snelle schets gemaakt over hoe je een Story aanmaakt binnen Storyblok. Zie beiden schetsen hieronder:
