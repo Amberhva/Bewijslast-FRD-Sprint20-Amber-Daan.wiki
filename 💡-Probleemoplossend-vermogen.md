@@ -108,6 +108,7 @@ We hebben tijdens het bouwen van de nieuwe FRD website gebruik gemaakt van een g
 import '/src/styles/global.css';
 ```
 
+### SCSS
 Sinds de start van het bouwen van de nieuwe FRD website, hebben we besloten om inline styles te vermijden en gebruik te maken van SCSS. We hebben nog niet gebruik gemaakt van variabelen. Dit willen we laten in de toekomst wel doen. Hieronder een voorbeeld van hoe ik SCSS heb gebruikt voor een component: 
 ```svelte
 <style lang="scss">
@@ -146,7 +147,7 @@ Sinds de start van het bouwen van de nieuwe FRD website, hebben we besloten om i
 ### JavaScript - Frameworks, API's & Library's
 Zoals ik al eerder heb verteld ben ik bezig met de nieuwe FRD website. Dit wordt gebouwd binnen Sveltekit met Storyblok als Headless CMS. We hebben ervoor gekozen om de website geheel dynamisch te maken en dat is vanwege enkele redenen: betere SEO, snellere laadtijden, schaalbaarheid en efficiëntie. Ik heb zowel meegeholpen aan de componenten voor de home pagina, blog pagina en het dynamisch maken van de about en de contact pagina. Zie hieronder: 
 
-**Home pagina**<br>
+### Home pagina
 Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zien
 ```svelte
 <script>
@@ -173,12 +174,12 @@ Deze code heb ik geschreven om de gehele content van de Story 'home' te laten zi
 	<StoryblokComponent blok={data.story.content} />
 {/if}
 ``` 
-**Componenten**<br>
+### Componenten
 Hieronder zie je dus de blokken die zijn gemaakt om de Home pagina te bouwen. Deze blokken zijn eigenlijk componenten die je binnen Sveltekit aanmaakt.
 ![Schermafbeelding 2024-05-28 150206](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/e086373a-4818-4e59-bb2c-dbdabaaaa6b5)
 
-**Storyblok API**<br>
-Hieronder zie je de +layout.js om gebruik te kunnen maken van de Storyblok API. Daarnaast importeer ik hier alle componenten die worden gebruikt binnen Storyblok
+### Storyblok API
+Hieronder zie je de +layout.js om gebruik te kunnen maken van de Storyblok API. Daarnaast importeer ik hier alle componenten die worden gebruikt binnen Storyblok. Zie hieronder:
 
 ```js
 // Importeer de Content types
@@ -258,7 +259,7 @@ export async function load() {
 }
 ```
 
-**Library - SplideJS**<br>
+### Library - SplideJS
 Voor dit component heb ik gebruik gemaakt van de SplideJS library. Op de home pagina wilden we een carousel hebben van de blog kaartjes. Dit had ik gemaakt met SplideJS. Zie hieronder: 
 ```svelte
 <script>
