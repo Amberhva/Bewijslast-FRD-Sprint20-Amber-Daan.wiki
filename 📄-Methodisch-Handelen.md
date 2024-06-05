@@ -1,5 +1,5 @@
 # 4.1.1 Je richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
-## Amber
+## Amber 4.1.1
 ### Asana
 Binnen FRD maken we gebruik van het programma Asana voor het beheren van projecttickets. Het takenbord is verdeeld in drie teams: Custom Team, Accessibility Team en Support Team. Ik maak deel uit van het Custom Team. Momenteel werk ik aan drie verschillende componenten van de nieuwe FRD-website en een ontwerp bouwen voor de Crelo website, dus de meeste van mijn tickets zijn hierop gericht.
 
@@ -36,11 +36,11 @@ Hieronder staat de planning voor de accessdash die ik heb gemaakt. deze planning
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/7fee25e8-bb1c-4094-b0af-bd5a38023117)
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
-### Amber
-### Daan 4.1.2
+## Amber 4.1.2
+## Daan 4.1.2
 
 # 4.1.3. Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
-## Amber
+## Amber 4.1.3
 ### Toegankelijkheid
 Zoals eerder vermeld is toegankelijkheid binnen FRD een prioriteit. Alles wat er word gebouwd moet toegankelijk zijn voor iedereen. Ik kreeg recent de taak om een carousel te gaan maken voor de homepagina van de nieuwe FRD website. Het carousel laat de blogs zien die door FRD zijn geschreven. Ik heb dus gevraagd aan mijn teamlead of ik hier een library voor mocht gaan gebruiken. Hier had ik goedkeuring voor gekregen. Maar ondanks dat carousels erg handig zijn om de inhoud van een website in beperkte ruimte weer te laten geven, zijn er vaak ernstige toegankelijkheidsproblemen.
 
