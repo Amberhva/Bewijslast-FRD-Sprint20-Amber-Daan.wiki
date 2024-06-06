@@ -1,9 +1,9 @@
 # 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
-## Amber
+## Amber 4.4.1
 ## Daan 4.4.1
 
 # 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
-## Amber
+## Amber 4.4.2
 ### Toelichting schetsen
 Ik heb voor mij en mijn collega's speciaal een schets gemaakt van hoe Storyblok in elkaar zit. Ik wist nog dat toen ik net begon met het werken binnen Storyblok, dat de documentatie niet bepaald duidelijk was voor mij. Dus ik dacht ik maak een schets en hou het simpel zodat mijn collega's en ik hierop terug kunnen vallen indien nodig.
 
@@ -29,7 +29,7 @@ Met behulp van deze schets heb ik mijn stage begeleider duidelijk kunnen maken w
 Hier heb ik een schets gemaakt van hoe wij hier misschien foutmeldingen voor verschillende categorieën zouden kunnen tonen. Hierin heb ik dan duidelijk kunnen maken dat wij hier misschien plaatsen wat de error precies inhoud, waar deze errors zouden voor komen & hoe je deze mogelijk zou kunnen oplossen.
 
 # 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
-## Amber
+## Amber 4.4.3
 Voor het bouwen aan de nieuwe FRD website heb ik gebruik gemaakt van enkele basis principes van het web. Enkele dingen wat ik heb gedaan zijn:
 ### HTML (HyperText Markup Language)
 Semantische HTML schrijven - dit is ook een must als het gaat om toegankelijkheid. Dus het was erg belangrijk om me hieraan te houden tijdens het coderen. Zie een voorbeeld hieronder:
