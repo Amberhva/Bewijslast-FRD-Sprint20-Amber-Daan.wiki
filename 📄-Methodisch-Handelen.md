@@ -83,6 +83,7 @@ Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossi
         };
 ```
 
+### CSS Code voor de animatie
 ```css
 .cursor-item:nth-of-type(3) {
             position: absolute;
