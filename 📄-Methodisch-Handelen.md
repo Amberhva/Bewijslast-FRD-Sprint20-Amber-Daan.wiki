@@ -151,7 +151,13 @@ Binnen dit verzoek haalde ik de X- en Y-coördinaten van de positie van de curso
     }
 ```
 
-### Javascript code alleen tonen binnen de section
+### Javascript code cursor alleen veranderen binnen de section
+Ik begon met het definiëren van een variabele genaamd cursorEffectSection buiten de onMount-functie, zodat ik deze binnen de functie kan gebruiken.
+
+Binnen de onMount-functie, die wordt uitgevoerd wanneer de component is ingeladen, selecteer ik eerst het element met de ID 'cursor-effect'. Daarna voeg ik event listeners toe voor wanneer de cursor de section binnenkomt en verlaat.
+
+Wanneer de muis de sectie binnenkomt, verander ik de opacity van een ander element met de ID 'you' naar 1, wat betekent dat het zichtbaar wordt. En wanneer de muis de sectie verlaat, verander ik de opacity van hetzelfde element naar 0, waardoor het weer onzichtbaar wordt.
+
 ```js
 // Definieer de variabele buiten de onMount
     let cursorEffectSection;
