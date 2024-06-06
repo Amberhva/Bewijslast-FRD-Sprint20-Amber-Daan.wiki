@@ -1,5 +1,5 @@
 # 4.3.1 Je betrekt gesprekspartners, luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
-## Amber
+## Amber 4.3.1
 ### Weekly stand-up
 Zoals ik eerder heb vermeld houden we binnen FRD elke week een stand-up met het hele team. Hier bespreken we wat we vorige week hebben gedaan en waar we deze week mee aan de slag gaan. Kort daarna hebben de verschillende teams met elkaar een meeting. De teams bestaan uit het Customs Team, Accessibility Team, Support Team en Branding. Ik zelf zit bij het Customs Team, dus dan gaan we door Asana heen en bespreken we elke ticket met elkaar. Als iemand een nieuwe taak/ticket heeft gekregen, bespreken we met elkaar hoe we dit willen gaan aanpakken. 
 
@@ -32,7 +32,7 @@ Tijdens een meeting over de Accessdash kwam Robbin met het idee om een soort cha
 
 
 # 4.3.2 Je presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
-## Amber
+## Amber 4.3.2
 ### Scroll animatie
 Ik kreeg voor het onderstaande component de taak om dit te bouwen binnen Sveltekit & Storyblok. Ik heb het component eerst statisch gebouwd binnen Sveltekit. Het idee was eerst om voor elke cursor een animatie af te laten spelen, met de bedoeling dat het lijkt alsof het een cursor is wat over het scherm beweegt. Elke cursor had dan zijn eigen beweging. Ik heb dit als eerst gebouwd maar vond het er persoonlijk erg druk uitzien. Ik heb dus gezocht naar een passende animatie voor de cursors. Toen kwam ik de [CSS Tricks | Scroll Animation](https://css-tricks.com/books/greatest-css-tricks/scroll-animation/) tegen, en dacht dat het perfect zou zijn voor de cursors.
 
@@ -56,7 +56,7 @@ Bij FRD ben ik bezig geweest om een opdracht te maken voor een paar eerste jaars
 Ik heb ook ene figma gemaakt waarin de designs staan voor de FDND studenten, in deze designs staan alleen ook wat pijlen met wat extra informatie van hoe wij willen dat bepaalde stukken eruit komen te zien en zouden kunnen werken. Hier staat ook nog een kleine samenvatting van wat de opdracht is en wat de accessdash is. [Figma](https://www.figma.com/design/7MRqNISwfDsh8aolpEaTjl/FDND-opdracht-AccessDash-Scan-Results?node-id=0-1&t=qx4hmg3lZuVg9dia-0)
 
 # 4.3.3 Je documenteert op professionele wijze en bespreekt voortgang met belanghebbenden. 
-## Amber
+## Amber 4.3.3
 
 ### Pull Request naar de juiste branch
 Zie hieronder een voorbeeld van hoe ik een pull request heb gemaakt naar de juiste branch. Ik probeer altijd een gedetailleerd mogelijke omschrijving mee te geven zodat dit ook helder is voor mijn collega's. Ik leg eerst uit om welke componenten het gaat. Dan schrijf ik daaronder wat ik precies heb gedaan per component. Zie afbeelding 1.
