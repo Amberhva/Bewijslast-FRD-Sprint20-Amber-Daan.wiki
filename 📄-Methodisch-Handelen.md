@@ -37,6 +37,49 @@ Hieronder staat de planning voor de accessdash die ik heb gemaakt. deze planning
 
 # 4.1.2 Je combineert principes, conventies en best-practices op het gebied van frontend, interface design en vormgeving en zet deze flexibel en onderbouwd in.
 ## Amber 4.1.2
+### Teamcursors component
+Een van de lastigste componenten waar wat JS bij kwam kijken was zeker het TeamCursors component. Dit is een component wat is ontworpen door mijn Teamlead Rowin. Zie hieronder het ontwerp:
+
+<img src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/c1d19560-83f2-4bb6-b43c-8bb297009027" width="800" height="350">
+
+### Wat te doen?
+Toen ik deze nieuwe taak kreeg, hebben Rowin en ik samen even gezeten om het idee te bespreken en de plannen ervoor. Dit is wat we hadden besproken:
+* De cursors moeten elk een eigen animatie hebben
+* Wanneer de cursor van de gebruiker in de sectie komt, zou het tof zijn als de cursor in de blauwe cursor veranderd met de tekst 'You?'
+* De cursors moeten uiteindelijk dynamisch gemaakt worden zodat wanneer er iemand toegevoegd moet worden, de persoon een kleur kan kiezen.
+* Uiteraard responsive zijn
+
+### Aan de slag
+Ik ben als eerste aan de slag gegaan met de opmaak van de tekst. Kort daarna ben ik aan de slag gegaan met het bouwen van de cursors. Dit moest ik eerst statisch bouwen dus ik heb de 7 svg's geëxporteerd uit Figma en ze geplaatst binnen het project. Ik heb aan de hand van de ```@keyframes``` eerst de animaties gemaakt voor elke svg. Elke svg bewoog anders waardoor het leek alsof het team hun eigen cursor aan het bewegen is op de website. 
+
+Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossing te zoeken wat past bij de nieuwe FRD website. Ik heb me ingeschreven voor verschillende frontend design & development nieuwsbrieven en in eentje werd er geschreven over een scroll-animation. Dit leek me perfect voor de nieuwe website en ben ook meteen onderzoek gaan doen naar hoe ik dit zou kunnen bouwen. Ik kwam terecht op een artikel van CSS-Tricks waar er een scroll-animation werd laten zien. Dit was precies waar ik naar zocht. Dit heb ik ook uiteindelijk gebruikt met enkele aanpassingen aan de code. Zie hieronder de code:
+
+```js
+// Deze functie wordt uitgevoerd wanneer de component is ingeladen
+    onMount(() => {
+        // Hier word er een eventlistener toegevoegd aan het window object voor het "scroll" event
+        // Telkens wanneer er wordt gescrold, zal de functie worden uitgevoerd
+        window.addEventListener(
+            "scroll",
+            () => {
+                // Hier word een CSS variabele genaamd "--scroll" op het body element van de pagina gezet,
+                // deze variabele zal worden gebruikt om de scrollpositie bij te houden
+                document.body.style.setProperty(
+                    "--scroll",
+                    //  Dit berekent de scrollpositie als een percentage van hoe ver de pagina is gescrold 
+                    // in verhouding tot de totale hoogte van de pagina
+                    window.scrollY / (document.body.offsetHeight - window.innerHeight) 
+                );
+            },
+            false
+        );
+
+        // Hier word de eventlistener verwijderd
+        return () => {
+            window.removeEventListener("scroll", window);
+        };
+```
+
 ## Daan 4.1.2
 
 # 4.1.3. Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
