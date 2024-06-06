@@ -5,7 +5,7 @@ Elke maand houden we binnen FRD een retrospect. Tijdens de retrospect blikken we
 <img width="5344" alt="Future Ready Design 2024" src="https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/cf51ae1e-14d4-4483-82af-7d1449470496">
 
 # 4.2.2 Je draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
-## Amber
+## Amber 4.2.2
 ### Weekly stand-up
 Elke maandag houden we een weekly stand-up. Dit is een meeting waar we elke week bespreken wat we vorige week hebben gedaan, waar we deze week mee aan de slag gaan en de voortgang van alle tickets binnen het Customs team. Zo is iedereen op de hoogte van elkaar en waar iedereen staat met hun tickets. Wanneer we de tickets langs gaan binnen Asana, bespreken we altijd hoe ver we zijn als een ticket nog niet af is, wat de obstakels zijn als een ticket de deadline niet heeft behaald, wat je hebt gedaan wanneer een ticket is afgerond en of je nog hulp nodig hebt als je verder gaat met een ticket. Zie afbeelding 1.
 
