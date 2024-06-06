@@ -47,7 +47,6 @@ Toen ik deze nieuwe taak kreeg, hebben Rowin en ik samen even gezeten om het ide
 * De cursors moeten elk een eigen animatie hebben
 * Wanneer de cursor van de gebruiker in de sectie komt, zou het tof zijn als de cursor in de blauwe cursor veranderd met de tekst 'You?'
 * De cursors moeten uiteindelijk dynamisch gemaakt worden zodat wanneer er iemand toegevoegd wilt worden, de persoon een kleur kan kiezen.
-* Uiteraard responsive zijn
 
 ### Aan de slag
 Ik ben als eerste aan de slag gegaan met de opmaak van de tekst. Kort daarna ben ik aan de slag gegaan met het bouwen van de cursors. Dit moest ik eerst statisch bouwen dus ik heb de 7 svg's geëxporteerd uit Figma en ze geplaatst binnen het project. Ik heb aan de hand van de ```@keyframes``` eerst de animaties gemaakt voor elke svg. Elke svg bewoog anders waardoor het leek alsof het team hun eigen cursor aan het bewegen is op de website. 
@@ -83,7 +82,7 @@ Als het component wordt ingeladen, word er een event listener toegevoegd aan de 
         };
 ```
 
-### CSS Code voor de animatie
+### SCSS Code voor de animatie
 In de onderstaande code zie je het component nadat ik het dynamisch heb gemaakt. Het zoekt naar het derde div-element met de class 'cursor-item'. Ik heb dit div-element een animatie gegeven, zodat de animatie wordt afgespeeld wanneer er wordt gescrolld. De animatie is gepauzeerd, omdat we willen dat deze pas begint wanneer er daadwerkelijk wordt gescrolld.
 ```css
 .cursor-item:nth-of-type(3) {
@@ -183,6 +182,40 @@ Wanneer de muis de sectie binnenkomt, verander ik de opacity van een ander eleme
             youElement.style.opacity = 0;
         });
     }); 
+```
+
+### Dynamisch maken TeamCursors
+Uiteindelijk moest ik de cursors dynamisch maken. Ik vroeg om verduidelijking bij mijn Teamlead, Rowin, over de beste aanpak hiervoor. Hij vertelde me dat ik alle divs en svg's moest verwijderen en er slechts één moest behouden. Daarnaast wilde hij dat wanneer een gebruiker een persoon toevoegt, deze persoon een kleur kan kiezen en dat de svg ook die kleur krijgt, samen met het toevoegen van een naam. 
+
+
+### Storyblok
+Ik heb in Storyblok een aantal dingen gedaan. Ik heb twee nestable blocks aangemaakt en die heb ik **team-cursors** en **svg-items** genoemd. In de block **team-cursors** heb ik enkele field-types toegevoegd; een text genaamd 'title' en een block genaamd 'cursors'. En in de block **svg-items** heb ik de field-types; een text genaamd 'name' en drie keer een plug-in voor de kleuren genaamd 'color', 'gradient_color' en 'box_shadow'. Op deze manier kan er binnen de block **team-cursors** een persoon worden toegevoegd, waar de naam ingevuld kan worden en de kleur gekozen kan worden. Zie de afbeelding hieronder:
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112861033/1ff97116-053b-4cf2-ad25-3af291529c29)
+
+### Foreach loop voor de cursors
+In de onderstaande code wordt eerst gekeken of er cursors zijn om weer te geven. Als dat het geval is, wordt er door elke cursor gelopen met behulp van een for each-loop. Voor elke cursor wordt er een <div> element gemaakt met de class "cursor-item". 
+
+Binnen elke <div> is er een SVG-element dat de kleur krijgt op basis van wat er in Storyblok is ingevuld. De kleur die de SVG krijgt, is de 'color' die we hebben ingesteld in Storyblok
+
+Daarnaast wordt er een <span> element gemaakt met de 'name' van de cursor. De achtergrondkleur van de span wordt ingesteld als een lineaire gradiënt, waarbij gebruik wordt gemaakt van de kleuren 'color' en 'gradient_color'. Ook wordt er een box-shadow toegepast op basis van de meegegeven 'box_shadow'. Zie de code hieronder:
+ 
+```svelte
+{#if blok.cursors[0]}
+        {#each blok.cursors as svgItems}
+            <div class="cursor-item">
+                <svg width="25" height="32" viewBox="0 0 25 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.90529 31.2229L0 3.52652L23.651 20.0799L11.5249 22.2079L11.2091 22.4418L4.90529 31.2229Z" fill="white"/>
+                    <path d="M2.46484 7.37704L5.89854 26.7645L10.2064 20.8325L10.3489 20.629L19.1837 19.0785L2.46484 7.37704Z" fill="{svgItems.color.color}"/>
+                </svg>
+                <span style="
+                    background-image: linear-gradient(to right, {svgItems.color.color}, {svgItems.color.color}, {svgItems.gradient_color.color});
+                    box-shadow: 0 0 40px 30px {svgItems.box_shadow.color};">
+                    {svgItems.name}
+                </span>
+            </div>
+        {/each} 
+    {/if}    
 ```
 
 ## Daan 4.1.2
