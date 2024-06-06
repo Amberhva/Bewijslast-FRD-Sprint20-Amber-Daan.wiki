@@ -1,5 +1,5 @@
 # 4.5.1 Je blijft op de hoogte van internationale ontwikkelingen in het vakgebied, omarmt verandering en maakt zelfstandig keuzes over eigen ontwikkeling.
-## Amber
+## Amber 4.5.1
 ### Future Ready Design - Stage
 Tijdens mijn stage bij FRD heb ik tot nu toe erg veel geleerd. Omdat ik de keuze heb gemaakt om me eigen aan te sluiten bij het Customs Team, heb ik veel meer geleerd over coderen. Ik heb vooral erg veel geleerd over Storyblok. Ik heb veel zelfstandig onderzoek moeten doen naar hoe Storyblok werkt en hoe ik eigenlijk een webpagina bouw met verschillende blokken. Ik heb vooral veel onderzoek moeten doen naar hoe ik een website bouw aan de hand van een slug. Daarnaast willen we de nieuwe FRD website tweetalig maken. Hier heb ik ook onderzoek naar gedaan naar hoe we dit zouden kunnen bereiken binnen Storyblok. Daarnaast heb ik ook erg veel geleerd over Sveltekit. Ik heb hier op school natuurlijk ook mee gewerkt, maar niet zoveel als ik had gewild. Tijdens mijn stage mocht ik er helemaal in duiken.
 
@@ -28,7 +28,7 @@ Er zijn meerdere mailings lijsten waar ik op geabonneerd ben zoals CSS Weekly, H
 Ik had het tijdens mijn assessment over dat ik er soms nog wat moeite heb met JS, Joost heeft mij daarom de tip gegeven om het boek You don't know JS te lezen. Dit boek ben ik vervolgens door gaan bladeren en heb ik meerdere dingen gelezen waar ik echt dingen van heb kunnen leren. Dit boek heeft mij vooral geholpen om Javascript meer te kunnen begrijpen. Vroeger had ik dus nog heel veel moeite met het lezen van javascript, maar door dit boek ben ik daar echt een stuk beter in geworden.
 
 # 4.5.2 Je maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
-## Amber
+## Amber 4.5.2
 ### Dynamisch maken van team cursors
 Ook moesten de team cursors dynamisch gemaakt worden. Dus binnen Storyblok moest je een nieuwe cursor aan kunnen maken en die zou dan automatisch te zien zijn op de website, waar de persoon ook een eigen kleur kan kiezen. Ik had geen idee hoe ik dit zou moeten doen, dus ben ik begonnen met research doen hoe ik dit kon bereiken binnen Storyblok. Ik ben erachter gekomen dat je met Storyblok apps kan downloaden. Ik had vervolgens de app Color Picker gedownload, want dat was precies wat ik nodig had. Vervolgens heb ik een blok moeten maken waar je een plug-in kan kiezen en dit heb ik color genoemd. Ik had totaal drie kleuren nodig, dus de andere twee heb ik gradient_color en box_shadow genoemd.
 
@@ -97,10 +97,8 @@ function disableCookies() {
 Ik heb ook voor ZekerZon een cookie melding gemaakt, deze heb ik alleen in wordpress moeten maken. Ik heb een tijdje onderzocht hoe dit precies zou moeten met wordpress, ik kwam er alleen al snel achter dat de beste manier waarschijnlijk zou zijn om een plugin te gebruiken genaamd CookieYes. Deze en andere plugins heb ik ook getest op gebied van toegankelijkheid, ik kwam er alleen al snel achter dat dit de beste optie was.
 ![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/18a3e298-f198-47d8-b323-b21377577bea)
 
-
-
 # 4.5.3 Je kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
-## Amber
+## Amber 4.5.3
 ### Team cursors component
 Ik werk momenteel nog steeds aan de nieuwe website, maar dit keer mocht ik werken aan drie verschillende componenten. Eentje daarvan was een component waar je de cursors ziet van elke werknemer binnen FRD. Deze cursors heb ik uiteindelijk geanimeerd van binnen naar buiten zodat ze om de tekst heen als een cirkel komen te staan wanneer de gebruiker scrolt. Daarnaast had de designer het idee om de cursor van de gebruiker zelf te veranderen in 'You?' wanneer de cursor in de sectie komt. 
 
