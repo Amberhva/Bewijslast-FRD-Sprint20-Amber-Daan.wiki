@@ -52,13 +52,16 @@ Toen ik deze nieuwe taak kreeg, hebben Rowin en ik samen even gezeten om het ide
 ### Aan de slag
 Ik ben als eerste aan de slag gegaan met de opmaak van de tekst. Kort daarna ben ik aan de slag gegaan met het bouwen van de cursors. Dit moest ik eerst statisch bouwen dus ik heb de 7 svg's geëxporteerd uit Figma en ze geplaatst binnen het project. Ik heb aan de hand van de ```@keyframes``` eerst de animaties gemaakt voor elke svg. Elke svg bewoog anders waardoor het leek alsof het team hun eigen cursor aan het bewegen is op de website. 
 
-Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossing te zoeken wat past bij de nieuwe FRD website. Ik heb me ingeschreven voor verschillende frontend design & development nieuwsbrieven en in eentje werd er geschreven over een scroll-animation. Dit leek me perfect voor de nieuwe website en ben ook meteen onderzoek gaan doen naar hoe ik dit zou kunnen bouwen. Ik kwam terecht op een artikel van CSS-Tricks waar er een scroll-animation werd laten zien. Dit was precies waar ik naar zocht. Dit heb ik ook uiteindelijk gebruikt met enkele aanpassingen aan de code. Zie hieronder de code:
+### Scroll-animation
+Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossing te zoeken wat past bij de nieuwe FRD website. Ik heb me ingeschreven voor verschillende frontend design & development nieuwsbrieven en in eentje werd er geschreven over een scroll-animation. Dit leek me perfect voor de nieuwe website en ben ook meteen onderzoek gaan doen naar hoe ik dit zou kunnen bouwen. Ik kwam terecht op een artikel van CSS-Tricks waar er een scroll-animation werd laten zien. Dit was precies waar ik naar zocht. Ik heb voordat ik het heb toegepast binnen het project, eerst een test versie gebouwd op CodePen. Nadat ik dit werkend heb gekregen heb ik het toegepast binnen het project. Zie hier het artikel: [Scroll Animation - CSS Tricks](https://css-tricks.com/books/greatest-css-tricks/scroll-animation/). En zie hieronder de code:
+
+### Javascript code scroll animation
 
 ```js
-// Deze functie wordt uitgevoerd wanneer de component is ingeladen
+// Deze functie wordt uitgevoerd wanneer het component is ingeladen
     onMount(() => {
         // Hier word er een eventlistener toegevoegd aan het window object voor het "scroll" event
-        // Telkens wanneer er wordt gescrold, zal de functie worden uitgevoerd
+        // Telkens wanneer er wordt gescrolld, zal de functie worden uitgevoerd
         window.addEventListener(
             "scroll",
             () => {
@@ -66,7 +69,7 @@ Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossi
                 // deze variabele zal worden gebruikt om de scrollpositie bij te houden
                 document.body.style.setProperty(
                     "--scroll",
-                    //  Dit berekent de scrollpositie als een percentage van hoe ver de pagina is gescrold 
+                    //  Dit berekent de scrollpositie als een percentage van hoe ver de pagina is gescrolld 
                     // in verhouding tot de totale hoogte van de pagina
                     window.scrollY / (document.body.offsetHeight - window.innerHeight) 
                 );
@@ -78,6 +81,42 @@ Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossi
         return () => {
             window.removeEventListener("scroll", window);
         };
+```
+
+```css
+.cursor-item:nth-of-type(3) {
+            position: absolute;
+            animation: SVGAnimation1 1s ease-in-out infinite;
+            animation-play-state: paused;
+            animation-delay: calc(var(--scroll) * -2s);
+
+            animation-iteration-count: 1;
+            animation-fill-mode: both;
+
+            svg {
+                display: block; 
+            }
+
+            span {
+                color: var(--color-black);
+                font-weight: 500;
+                display: inline-block; 
+                border-radius: 0.4em; 
+                padding: 0.3em 0.7em; 
+                box-sizing: border-box; 
+                white-space: nowrap; 
+                margin-left: 0.8em; 
+            }
+
+//Animations
+@keyframes SVGAnimation1 {
+        from {
+            transform: translateX(-50%) translateY(-50%);
+        }
+        50%, 100% {
+            transform: translateX(-25em) translateY(5em);
+        }
+    }
 ```
 
 ## Daan 4.1.2
