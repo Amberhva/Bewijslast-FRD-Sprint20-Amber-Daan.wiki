@@ -46,18 +46,18 @@ Een van de lastigste componenten waar wat JS bij kwam kijken was zeker het TeamC
 Toen ik deze nieuwe taak kreeg, hebben Rowin en ik samen even gezeten om het idee te bespreken en de plannen ervoor. Dit is wat we hadden besproken:
 * De cursors moeten elk een eigen animatie hebben
 * Wanneer de cursor van de gebruiker in de sectie komt, zou het tof zijn als de cursor in de blauwe cursor veranderd met de tekst 'You?'
-* De cursors moeten uiteindelijk dynamisch gemaakt worden zodat wanneer er iemand toegevoegd moet worden, de persoon een kleur kan kiezen.
+* De cursors moeten uiteindelijk dynamisch gemaakt worden zodat wanneer er iemand toegevoegd wilt worden, de persoon een kleur kan kiezen.
 * Uiteraard responsive zijn
 
 ### Aan de slag
 Ik ben als eerste aan de slag gegaan met de opmaak van de tekst. Kort daarna ben ik aan de slag gegaan met het bouwen van de cursors. Dit moest ik eerst statisch bouwen dus ik heb de 7 svg's geëxporteerd uit Figma en ze geplaatst binnen het project. Ik heb aan de hand van de ```@keyframes``` eerst de animaties gemaakt voor elke svg. Elke svg bewoog anders waardoor het leek alsof het team hun eigen cursor aan het bewegen is op de website. 
 
 ### Scroll-animation
-Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossing te zoeken wat past bij de nieuwe FRD website. Ik heb me ingeschreven voor verschillende frontend design & development nieuwsbrieven en in eentje werd er geschreven over een scroll-animation. Dit leek me perfect voor de nieuwe website en ben ook meteen onderzoek gaan doen naar hoe ik dit zou kunnen bouwen. Ik kwam terecht op een artikel van CSS-Tricks waar er een scroll-animation werd laten zien. Dit was precies waar ik naar zocht. Ik heb voordat ik het heb toegepast binnen het project, eerst een test versie gebouwd op CodePen. Nadat ik dit werkend heb gekregen heb ik het toegepast binnen het project. Zie hier het artikel: [Scroll Animation - CSS Tricks](https://css-tricks.com/books/greatest-css-tricks/scroll-animation/). En zie hieronder de code:
+Dit vond ik er persoonlijk druk uitzien, dus probeerde ik naar een andere oplossing te zoeken die past bij de nieuwe FRD website. Ik heb me ingeschreven voor verschillende nieuwsbrieven over frontend design & development, en in één daarvan werd geschreven over een scroll-animatie. Dit leek me perfect voor de nieuwe website, dus ben ik meteen onderzoek gaan doen naar hoe ik dit zou kunnen bouwen. Ik kwam terecht op een artikel van CSS-Tricks waarin een scroll-animatie werd getoond. Dit was precies waar ik naar op zoek was. Voordat ik het echter binnen het project heb toegepast, heb ik eerst een testversie gebouwd op CodePen en aan mijn Teamlead laten zien. Natuurlijk om te controleren of hij het ook een tof en passend idee vond. Nadat ik goedkeuring had gekregen om het toe te passen, heb ik het binnen het project gebouwd. Zie hier het artikel: [Scroll Animation - CSS Tricks](https://css-tricks.com/books/greatest-css-tricks/scroll-animation/). En zie hieronder de code:
 
 ### Javascript code scroll animation
-
-```js
+Als het component wordt ingeladen, word er een event listener toegevoegd aan de window. Deze functie berekend de scrollpositie als een percentage van de totale paginahoogte en word opgeslagen in een css variabele genaamd '--scroll' op het body element. Uiteindelijk wordt de event listener verwijderd wanneer het component niet meer aanwezig is op de pagina en word er geen code meer uitgevoerd.
+```js 
 // Deze functie wordt uitgevoerd wanneer het component is ingeladen
     onMount(() => {
         // Hier word er een eventlistener toegevoegd aan het window object voor het "scroll" event
@@ -84,6 +84,7 @@ Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossi
 ```
 
 ### CSS Code voor de animatie
+In de onderstaande code zie je het component nadat ik het dynamisch heb gemaakt. Het zoekt naar het derde div-element met de class 'cursor-item'. Ik heb dit div-element een animatie gegeven, zodat de animatie wordt afgespeeld wanneer er wordt gescrolld. De animatie is gepauzeerd, omdat we willen dat deze pas begint wanneer er daadwerkelijk wordt gescrolld.
 ```css
 .cursor-item:nth-of-type(3) {
             position: absolute;
@@ -118,6 +119,64 @@ Dit vond ik er persoonlijk druk uitzien dus probeerde ik naar een andere oplossi
             transform: translateX(-25em) translateY(5em);
         }
     }
+```
+
+### Cursor gebruiker veranderen in een div
+Dit vond ik ook erg tricky. Ik moest dus de cursor van de gebruiker veranderen in een div die er net zo uitzag als de andere cursors, maar dan met 'You?'. Dit gebeurd alleen wanneer de cursor van de gebruiker in de section is. Als de gebruiker de section verlaat, dan veranderd de cursor weer naar een normale cursor. Ik wist niet hoe ik dit moest aanpakken en heb dus om hulp gevraagd aan mijn collega Rowin. Hij is mijn Teamlead en weet veel van JS. Hij had me vervolgens uitgelegd dat ik met on:mousemove iets kan doen en heeft me ook een voorbeeld project laten zien wat hij had gemaakt voor school. Dit gaf me een beter inzicht. 
+
+### CodePen gevonden
+Ik heb gezocht op het internet en heb uiteindelijk een CodePen gevonden die de cursor positie berekend en dit ook laat zien. Zie hier: [Get current mouse position with Javascript](https://codepen.io/ahmedbnabouelezz/pen/wvWZWjO). Deze code heb ik gebruikt omdat dit ook precies is wat ik nodig had. Zie onderstaande code:
+
+### Javascript code positie muis verkrijgen
+In deze functie controleer ik eerst of er al een animatieverzoek was. Als dat zo was, annuleerde ik het om te voorkomen dat er te veel verzoeken tegelijk werden uitgevoerd. Daarna maakte ik een nieuw animatieverzoek met requestAnimationFrame.
+
+Binnen dit verzoek haalde ik de X- en Y-coördinaten van de positie van de cursor op. Vervolgens selecteerde ik het element met de ID 'you' en stelde ik de top en left CSS-style van dat element in op de Y- en X-coördinaten van de cursor. Op deze manier beweegt het element 'you' altijd met de cursor over de pagina.
+
+```js
+// Variabele om het ID van het animatieverzoek bij te houden
+    let requestId; 
+    // Functie om de positie van de muis te verkrijgen
+    function getCursor(event) { 
+        if (requestId) {
+            cancelAnimationFrame(requestId); // Als er al een animatieverzoek is, annuleer het dan
+        }
+        requestId = requestAnimationFrame(() => { // Maak een nieuw animatieverzoek
+            let x = event.clientX; // X-coördinaat van de muispositie op het scherm
+            let y = event.clientY; // Y-coördinaat van de muispositie binnen het viewport
+
+            const infoCard = document.getElementById('you'); // Haal het element op met de id 'you'
+            infoCard.style.top = (y + 0) + "px"; // Stel de 'top' CSS-stijl in op de Y-coördinaat van de muis
+            infoCard.style.left = (x + 0) + "px"; // Stel de 'left' CSS-stijl in op de X-coördinaat van de muis
+        });
+    }
+```
+
+### Javascript code alleen tonen binnen de section
+```js
+// Definieer de variabele buiten de onMount
+    let cursorEffectSection;
+
+    // Voer de code uit wanneer de component is ingeladen
+    onMount(() => {
+        // Selecteer het element met de id 'cursor-effect' nadat de component is ingeladen
+        // cursorEffectSection = document.getElementById('cursor-effect');
+
+        // Voeg een event listener toe voor wanneer de muis de sectie binnenkomt
+        cursorEffectSection.addEventListener('mouseenter', () => {
+            // Selecteer het element met de id 'you'
+            const youElement = document.getElementById('you');
+            // Verander de opacity van het 'you'-element naar 1 wanneer de muis de sectie binnenkomt
+            youElement.style.opacity = 1;
+        });
+
+        // Voeg een event listener toe voor wanneer de muis de sectie verlaat
+        cursorEffectSection.addEventListener('mouseleave', () => {
+            // Selecteer het element met de id 'you'
+            const youElement = document.getElementById('you');
+            // Verander de opacity van het 'you'-element naar 0 wanneer de muis de sectie verlaat
+            youElement.style.opacity = 0;
+        });
+    }); 
 ```
 
 ## Daan 4.1.2
