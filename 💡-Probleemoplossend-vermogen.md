@@ -1,6 +1,28 @@
 # 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
 ## Amber 4.4.1
 ## Daan 4.4.1
+### Hackathon
+Hier bij FRD zijn wij bezig geweest met het houden van een hackathon, deze hackathon had de vraag hoe wij bij FRD een creatieve oplossing zouden kunnen bedenken om een saai form field te vervangen voor als je wil komen werken bij FRD. Vervolgens hebben wij aan een rad gedraaid om random teams te maken, hieruit ben ik samen met Amber in een team terecht gekomen. Hierna hadden wij ongeveer 50 minuten de tijd om met een idee te komen dat wij dan vervolgens zouden presenteren aan de rest van het team
+
+### Opdracht bedenken
+Wij waren de hackathon begonnen met een korte brainstorm sessie, Hierin hebben wij in 2 minuten snel samen wat ideeën bedacht en hebben zij deze opgeschreven.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/b005bfca-6769-4c63-a1d9-e7ac26f4a8cc)
+
+
+Vervolgens zijn wij in 5 minuten gaan kijken hoe wij welke ideeën misschien zouden kunnen gaan uitwerken. Hier hebben wij vervolgens een poll gemaakt om te kijken welk idee ons het best leek.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/bb5e7582-5212-4a5b-bb4a-bdc338dee2f5)
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/4c788115-ffef-4055-bd6a-65153182d979)
+
+
+### Schetsen
+Na even te bespreken hoe wij precies te werk zouden willen gaan hebben wij gekozen om een figjam snelle schetsen te maken aangezien wij niet lang de tijd meer hadden. Hier hebben wij in stappen uitgelegd hoe wij dit project mogelijk voor ons zouden kunnen zien. Ons uiteindelijke idee was dan om een soort website te maken waar je een fake interview langs gaat en kort aan een opdracht werkt zodat wij bij FRD kunnen kijken of je over de juist technieken beschikt. Je zou dan eerst een vooraf opgenomen meeting in gaan waaruit je een korte briefing op zou moeten stellen. Hierna kreeg je een simpelere versie van figma te zien waarin je een simpel design kon maken. Bij stap 4 was het de bedoeling om een klein stukje code te schrijven waarin je een beetje css aanpast. Als laatste stap liet je dit zien aan de fake opdrachtgevers en zou je je gegevens achter kunnen laten zodat wij contact met je op zouden kunnen nemen als wij geintresseerd zijn.
+
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/2ab3291f-d675-4081-85d6-20ea19465917)
+
+
+
+### Presenteren
+Vervolgens hebben wij dit aan ons team mogen presenteren, Hun vonden dit een goed idee om meer inzicht te kunnen krijgen op wat iemand kan en waar ze dan ook echt goed in zouden zijn, wij zijn hierom ook tweede geworden. Rowin en Douwe hadden gewonnen, hun hadden een idee waar wij ook al een beetje aan dachten om een formulier te maken die je zelf zou moeten stylen/coderen.
 
 # 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ## Amber 4.4.2
