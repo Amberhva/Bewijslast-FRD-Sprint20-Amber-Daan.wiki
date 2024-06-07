@@ -1,6 +1,4 @@
 # 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
-## Amber 4.4.1
-## Daan 4.4.1
 ### Hackathon
 Hier bij FRD zijn wij bezig geweest met het houden van een hackathon, deze hackathon had de vraag hoe wij bij FRD een creatieve oplossing zouden kunnen bedenken om een saai form field te vervangen voor als je wil komen werken bij FRD. Vervolgens hebben wij aan een rad gedraaid om random teams te maken, hieruit ben ik samen met Amber in een team terecht gekomen. Hierna hadden wij ongeveer 50 minuten de tijd om met een idee te komen dat wij dan vervolgens zouden presenteren aan de rest van het team
 
