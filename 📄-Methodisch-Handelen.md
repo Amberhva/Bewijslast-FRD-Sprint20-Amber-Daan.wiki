@@ -225,6 +225,48 @@ Tijdens de accessdash ben ik bezig geweest om een responsive design bijvoorbeeld
   Hier komt css waarin ik responsive design toe pas.
 ```
 
+### Semantische HTML
+Semantische HTML is erg belangrijk voor dingen zoals toegankelijkheid, dit is ook erg belangrijk zodat je gemakkelijk je code terug zou kunnen lezen. Daarom ben ik bezig geweest om mijn HTML zo semantisch mogelijk te maken. Zie een voorbeeld hieronder:
+```HTML
+<section class="heading-container wrapper-large" use:storyblokEditable={blok}>
+    <h2>{blok.title}</h2>
+</section>
+
+<section class="content-container wrapper-large">
+    {#each blok.projects as listItem}
+        <article class="left-container">
+            <section class="image-container">
+                <img src={listItem.image.filename} alt={listItem.image.alt}>
+            </section>
+            <section class="text-container">
+                <h4>{listItem.subtitle}</h4>
+                <h3>{listItem.title}</h3>
+                <p>{listItem.text}</p>
+                <a href={listItem.button_link.cached_url} class="button button-quaternary">
+                    <span>{listItem.button_text}</span>
+                    <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.58203 11H17.4154" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M11 4.5835L17.4167 11.0002L11 17.4168" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </section>
+        </article>
+    {/each}
+
+    {#if blok.button_text}
+        <section class="button-container">
+            <a href={blok.button_link.cached_url} class="button button-primary">
+                <span>{blok.button_text}</span>
+                <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.58203 11H17.4154" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M11 4.5835L17.4167 11.0002L11 17.4168" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </section>
+    {/if}
+</section>
+```
+
 # 4.1.3. Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ## Amber 4.1.3
 ### Toegankelijkheid
