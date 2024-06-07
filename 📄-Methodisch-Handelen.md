@@ -267,6 +267,208 @@ Semantische HTML is erg belangrijk voor dingen zoals toegankelijkheid, dit is oo
 </section>
 ```
 
+### SCSS
+Toen wij wouden gaan beginnen met het coderen van de nieuwe website zijn wij bij elkaar gekomen om te kijken hoe wij van plan waren dit aantepakken. Hier hebben wij het dan gehad over hoe wij onze semantische HTML gingen schrijven, dat wij van plan waren om een Global CSS te gebruiken voor herhalenden punten. Wat vooral uit dit gesprek kwam is dat wij van plan waren om SCSS te gaan gebruiken, SCSS is een verbeterde versie van CSS die je helpt om gemakkelijker en efficiënter stijlen voor websites te schrijven. Scss kan er ook voor zorgen dat je minder classes hoeft te gebruiken. Hieronder staat een voorbeeld van wat SCSS die ik heb gemaakt:
+```scss
+.heading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7.5em;
+
+    h2 {
+        font-size: 2.5em;
+        margin-bottom: 0.5rem;
+    }
+}
+
+.content-container {
+    // max-width: 1200px;
+    margin: 3em auto 3em; 
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    color: var(--color-white);
+    gap: 6.25em;
+
+    .button-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: -2.5em;
+    }
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+
+    h4 {
+        margin-bottom: .25em;
+        font-weight: 300;
+        font-size: 1em;
+        font-family: var(--font-degular);
+        color: var(--color-white-45);
+    }
+
+    h3 {
+        font-size: 1.8em;
+        margin-bottom: .6em;
+    }
+
+    p {
+        margin-bottom: 1em;
+        font-size: 1em;
+        color: var(--color-white-45);
+    }
+
+}
+
+// .left-container {
+article {
+    display: flex;
+    flex-direction: row;
+
+    .image-container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start; 
+
+        img {
+            border-radius: 1em;
+            max-width: 22.5em;
+        }
+    }
+
+    .text-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start; 
+        padding: 0 0.5em;
+    }
+}
+
+// .right-container {
+article:nth-of-type(even) {
+    display: flex;
+    flex-direction: row-reverse; 
+    // margin-top: 5em; 
+
+    h4 {
+        align-self: flex-start;
+    }
+
+    button {
+        align-self: flex-start;
+    }
+
+    .image-container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end; 
+    }
+
+    .text-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start; 
+        padding: 0 0.5em;
+    }
+}
+
+article:nth-of-type(odd) {
+    flex-direction: row; 
+}
+
+article:nth-of-type(even) {
+    flex-direction: row-reverse; 
+    
+    .image-container {
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+    }
+}
+
+.image-container, .text-container {
+    flex: .75;
+}
+
+.image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1em;
+    max-width: 30em;
+}
+
+.text-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 1em;
+}
+
+@media (max-width: 900px) {
+    .content-container {
+        align-items: center;
+        text-align: left;
+
+        .button-container {
+            margin-top: 2em;
+        }
+    }
+
+    article {
+        flex-direction: column;
+        // max-width: 600px;
+    }
+
+    .image-container img, .text-container {
+        width: 100%;
+    }
+
+
+    .heading-container {
+
+        h2 {
+            font-size: 2.25em;
+        }
+    }
+
+    .content-container {
+        margin: 0;
+    }
+
+    h4 {
+        margin-top: 1em;
+    }
+}
+```
+
+### Hi-fi designs Accessdash
+Tijdens deze sprint heb ik ook de hi-fi designs van accessdash af kunnen ronden. Ik ben hier een hele tijd mee bezig geweest omdat wij druk bezig waren verschillende versies te maken en bekijken. Hier ben ik bezig geweest om meerdere principes aan te houden, zoals dat voor toegankelijkheid de tekst altijd groter moet zijn dan 15 pixels en heb ik rekening gehouden met kleur contrast.
+### Designs accessdash
+Hieronder staat de belangrijkste pagina, op deze pagina staan alle links van een partner en kan je snel zien op welk nieveau deze zijn en of ze een goed score hebben.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/0c03beae-e417-40e4-8eb0-5e71f85ea790)
+
+Hieronder staat het design van de checklist zelf, met deze checklist zou je de WCAG langs moeten kunnen gaan om te kijken of je website goed toegankelijk is.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/714a6493-7a84-4dd4-8611-08831807426b)
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/3a60dd0d-936a-410c-8469-93072c59052a)
+
+Hieronder staat het design van de admin pagina, hierop kan je zien hoe goed alle partners het doen en kan je zien welke partners je hebt.
+![image](https://github.com/Amberhva/Bewijslast-FRD-Sprint20-Amber-Daan/assets/112856372/11969ef2-3362-4faa-bf77-32d0ab89a4ce)
+
+
 # 4.1.3. Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ## Amber 4.1.3
 ### Toegankelijkheid
