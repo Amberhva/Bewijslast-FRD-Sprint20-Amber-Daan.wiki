@@ -222,7 +222,14 @@ Daarnaast wordt er een <span> element gemaakt met de 'name' van de cursor. De ac
 ### Responsive design
 Tijdens de accessdash ben ik bezig geweest om een responsive design bijvoorbeeld toe te passen op een paar blokken van de accessdash. Bij accessdash hoeft niet alles volledig responsive te zijn tot mobiel, maar deze blokken zijn dat hier dan nog wel.
 ```css
-  Hier komt css waarin ik responsive design toe pas.
+  .websites {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(23em, 1fr));
+        gap: 1.5em;
+        list-style-type: none;
+        margin: 0 1em 1em;
+        margin-left: 15rem;
+    }
 ```
 
 ### Semantische HTML
