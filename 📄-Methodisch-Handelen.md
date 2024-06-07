@@ -219,6 +219,11 @@ Daarnaast wordt er een <span> element gemaakt met de 'name' van de cursor. De ac
 ```
 
 ## Daan 4.1.2
+### Responsive design
+Tijdens de accessdash ben ik bezig geweest om een responsive design bijvoorbeeld toe te passen op een paar blokken van de accessdash. Bij accessdash hoeft niet alles volledig responsive te zijn tot mobiel, maar deze blokken zijn dat hier dan nog wel.
+```css
+  Hier komt css waarin ik responsive design toe pas.
+```
 
 # 4.1.3. Je bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ## Amber 4.1.3
