@@ -446,7 +446,7 @@ Semantische HTML is erg belangrijk voor dingen zoals toegankelijkheid, dit is oo
                 <img src={listItem.image.filename} alt={listItem.image.alt}>
             </section>
             <section class="text-container">
-                <h4>{listItem.subtitle}</h4>
+                <p>{listItem.subtitle}</p>
                 <h3>{listItem.title}</h3>
                 <p>{listItem.text}</p>
                 <a href={listItem.button_link.cached_url} class="button button-quaternary">
